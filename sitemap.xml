@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://auge.m-vf.de/</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://auge.m-vf.de/studie/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://auge.m-vf.de/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://auge.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://auge.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://auge.m-vf.de/ueber.html</loc></url>
+<url><loc>https://auge.m-vf.de/studie/43104654/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/43104381/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/43103589/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/43089371/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/43089324/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://auge.m-vf.de/studie/43027993/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://auge.m-vf.de/studie/43102586/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://auge.m-vf.de/studie/43100930/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://auge.m-vf.de/studie/43099752/</loc><lastmod>2026-11-28</lastmod></url>
