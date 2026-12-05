@@ -2413,62 +2413,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS Med", year:"2026", pmid:"43131318",
-    author:"Costello RE et al.", pubdate:"03.12.2026",
+    journal:"Am J Ophthalmol", year:"2026", pmid:"43132250",
+    author:"Servillo A et al.", pubdate:"03.12.2026",
     added:"03.12.2026",
-    title:"Anti-VEGF-Injektionen: Kein erhöhtes Nierenschädigungsrisiko, aber mehr Hypertonie",
-    sum:"Kohortenstudie mit elektronischen Gesundheitsdaten aus England (2013–2020) bei 8.033 Menschen mit und 185.355 ohne Diabetes, die intravitreale Anti-VEGF-Injektionen mit Vergleichsgruppen verglichen.",
-    result:"Keine signifikante Assoziation zwischen Anti-VEGF-Initiation und ≥40% eGFR-Rückgang (Hazard Ratio 1,09 bei Diabetes, 1,08 ohne). Jedoch: erhöhtes Hypertonie-Risiko bei Menschen ohne Diabetes (HR 1,32, 95% CI 1,14–1,51), stärkste Assoziation in den ersten 6 Monaten. Albuminurie-Progression im ersten Jahr bei Diabetes erhöht.",
-    transfer:"UK-Daten, vergleichbares NHS-System; Sicherheitsbefund übertragbar, Monitoring bei erhöhter Albuminurie empfohlen"
+    title:"Paul-Glaukom-Implantat: Augeninnendruck und Versagensrisiken",
+    sum:"Multicenter-Studie mit 644 Augen zur Augendruckkontrolle und zu Versagensrisiken nach Paul-Glaukom-Implantat-Chirurgie mit Langzeitbeobachtung.",
+    result:"Mediane IOP-Reduktion von 26 auf 13 mmHg bei 2-Jahres-Follow-up; Gesamterfolgsraten bei 1 Jahr zwischen 36,5–79,7 %, vollständige Erfolgsraten (medikamentenfrei) zwischen 19,1–28,5 %; Wiederoperationen wegen Komplikationen bei 16,1 % bis 2 Jahre. Höheres Alter und intraoperatives Mitomycin C waren mit niedrigerem Versagensrisiko verbunden (HR 0,61–0,68 bzw. 0,85–0,93 pro 10 Jahre).",
+    transfer:"Europäische Multicenterstudie (Belgien, Italien, Spanien, UK, Deutschland), direkt auf deutsche Versorgungswirklichkeit übertragbar."
   },
   {
-    journal:"Eur Radiol Exp", year:"2026", pmid:"43130670",
-    author:"Manava P et al.", pubdate:"03.12.2026",
+    journal:"Am J Ophthalmol", year:"2026", pmid:"43132249",
+    author:"Mahmud A et al.", pubdate:"03.12.2026",
     added:"03.12.2026",
-    title:"MRT-Kontrastmittel zeigt Ödem-Muster im Glaukom: Vorderkammer und Glaskörper betroffen",
-    sum:"Prospektive deutsche Studie (Nürnberg) mit MRT-Bildgebung bei 18 Glaukom-Patienten vs. 24 Kontrollen, um verzögerte Kontrastmittel-Anreicherung in okulären und periokulären Kompartimenten zu untersuchen.",
-    result:"Signifikante Unterschiede in der späten Kontrastmittel-Anreicherung zwischen Glaukom und Kontrollen: zentrale Vorderkammer (Cohen d=1,13; q&lt;0,001), laterale Vorderkammer (d=0,73; q&lt;0,001), Glaskörper (d=0,91; q&lt;0,001), Sehnervenscheide (d=0,55; q=0,025), Meckel-Höhle (d=0,62; q=0,049). Frühe Anreicherung zeigte keine signifikanten Unterschiede in posterioren Strukturen.",
-    transfer:"Deutsche Daten, vergleichbare Dokumentation; MRT als potenzieller Biomarker für Glaukom-Pathophysiologie"
+    title:"Antikoagulantien bei Kataraktoperation: Keine erhöhte Blutungsrate",
+    sum:"Systematische Übersichtsarbeit mit Metaanalyse von 9 Studien (über 39.000 Augen) zur Frage, ob die Fortsetzung systemischer Antikoagulation das Blutungsrisiko bei Kataraktchirurgie erhöht.",
+    result:"Beste korrigierte Sehschärfe postoperativ kein Unterschied (Mittelwertdifferenz 0,05 logMAR); Augeninnendruck und Hornhautödem vergleichbar zwischen Gruppen; sehbedrohliche Blutungskomplikationen (Glaskörperblutung, Retinal-/Papillenblutung, Vorderkammer-Blutung) ohne Erhöhung durch Antikoagulation. Leicht erhöhte subkonjunktivale Blutungen (RR 1,60), aber klinisch nicht relevant.",
+    transfer:"Internationale Studien, Befund zur Behandlungssicherheit unabhängig vom Versicherungssystem übertragbar."
   },
   {
-    journal:"Eye (Lond)", year:"2026", pmid:"43126972",
-    author:"Monachan MT et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Kataraktoperation bei schwerem Sehverlust: 82,6% erreichen Lesefähigkeit ohne Co-Pathologien",
-    sum:"Analyse von 58.531 Kataraktoperationen im UK-Datenbank-Register (2010–2024) mit präoperativ Counting Fingers oder schlechterer Sehschärfe.",
-    result:"Mediane postoperative Sehschärfe 0,20 logMAR. Bei Bruneszenz ohne Co-Pathologie: 82,6% erreichen ≥0,30 logMAR (Lesefähigkeit); nur 3,4% bleiben blind. Bei Bruneszenz + Co-Pathologie: 58,7%. Ohne fortgeschrittene Katarakt (Co-Pathologie dominant): 49,5% erreichen Fahrstandard.",
-    transfer:"Deutsche Kliniken mit ähnlichem Datenerfassungsstandard, Counseling bei schwerem Ausgangs-Sehverlust"
-  },
-  {
-    journal:"BMC Ophthalmol", year:"2026", pmid:"43127394",
-    author:"Indaram M et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Dichoptische Amblyopie-Therapie: Medicaid-Versicherte erzielen gleiche Sehschärfe-Verbesserung wie privat Versicherte",
-    sum:"Retrospektive Registerstudie bei 182 Kindern (mindestens 12 Wochen digitale dichoptische Therapie mit Luminopia) zum Vergleich der Sehschärfe-Verbesserung zwischen Medicaid- und privatversicherten Patienten.",
-    result:"Mittlere Sehschärfe-Verbesserung äquivalent: Medicaid +1,3 Zeilen, privat +1,1 Zeilen (TOST p=0,003; Differenz p=0,40). Wöchentliche Nutzung nicht unterschiedlich (3,4 vs. 3,2 h/Woche). Verbesserung größer bei schlechterer Ausgangsvisus und therapienaiven Kindern.",
-    transfer:"USA (Medicaid/private Versicherung), aber Effektivitätsbefund unabhängig von Versicherungstyp relevant"
-  },
-  {
-    journal:"Front Med (Lausanne)", year:"2026", pmid:"43128834",
-    author:"Huang M et al.", pubdate:"18.11.2026",
+    journal:"Semin Ophthalmol", year:"2026", pmid:"43133223",
+    author:"Ibrahim T et al.", pubdate:"03.12.2026",
     added:"03.12.2026",
-    title:"Simulation verbessert Meibom-Massage-Kompetenz: 76–88% größerer Effekt als Standardtraining",
-    sum:"Randomisierte Vergleichsstudie mit 44 Augenärztinnen/Augenärzten an einer chinesischen Spezialklinik, die In-situ-Simulationstraining gegen Routinetraining bei Meibom-Drüsen-Expression verglich.",
-    result:"In-situ-Gruppe erzielte signifikant bessere Leistung in allen Outcomes (p&lt;0,001): Sicherheitsgefahren-Erkennungsquote höher, Massagekompetenz-Scores höher, Trainingseffektivität höher. Effektgrößen r=0,76–0,88 (groß). Routine-Gruppe zeigte weniger Sicherheitsbewusstsein und technische Kompetenz.",
-    transfer:"China, Versorgungsklinik; Modell der Skill-Verbesserung durch Simulation auf deutsche Einrichtungen übertragbar"
+    title:"Phentolamin-Augentropfen: Sichere Mydriasis-Umkehrung",
+    sum:"Metaanalyse von 4 randomisierten Studien (607 Teilnehmende) zur Wirksamkeit und Sicherheit von Phentolamin-Lösung zur Beschleunigung der Pupillenrückbildung nach Mydriasis-Induktion.",
+    result:"Phentolamin erhöhte die Wahrscheinlichkeit der Rückkehr zur Ausgangs-Pupillengröße (≤0,2 mm Unterschied) um das 15,36-Fache innerhalb 60 Minuten (95%-KI 6,37–37,04); stärkste Effekte bei 60 Minuten bis 24 Stunden, grösste Pupillenreduktion nach 2 Stunden (Mittelwertdifferenz −1,96 mm). Konjunktivale Rötung und lokale Beschwerden häufiger, aber mild und vorübergehend.",
+    transfer:"USA-Studien, Sicherheitsbefund zu zugelassenem Pharmakon unabhängig vom System übertragbar."
   },
   {
-    journal:"BMC Ophthalmol", year:"2026", pmid:"43127364",
-    author:"Alseneid A et al.", pubdate:"14.09.2026",
+    journal:"Clin Exp Optom", year:"2026", pmid:"43127682",
+    author:"Le QA et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Rho-Kinase-Hemmer in FECD-Chirurgie: Trend zu besserer Endothelerhaltung, Evidenz noch niedrig",
-    sum:"Systematische Übersicht und Metaanalyse von 4 kontrollierten Studien (100 Patienten, 131 Augen) zu topischen ROCK-Inhibitoren (Ripasudil) perioperativ bei FECD-Chirurgie.",
-    result:"Metaanalyse: nicht-signifikanter Trend für BCVA-Vorteil (SMD −0,80; 95% CI −2,26–0,66; p=0,144) und CCT (MD −34,21 μm; p=0,326). Endothelzellerhaltung in allen Ripasudil-Studien, aber Messverfahren unterschiedlich. Eine Studie mit fortgeschrittener FECD: 0% Dekomposition mit Ripasudil vs. 43% Kontrolle. Certaintly of Evidence: niedrig bis sehr niedrig.",
-    transfer:"Internationale Daten; Trend vielversprechend, aber größere RCTs vor klinischer Empfehlung notwendig"
+    title:"Lutein und Zeaxanthin: Ernährung reduziert AMD-Biomarker",
+    sum:"Systematische Übersichtsarbeit von 14 randomisierten Studien zu Nahrungsmustern, Lebensmitteln und Nährstoffen mit Einfluss auf Biomarker des AMD-Risikos.",
+    result:"Pistazien, Spinat, Grünkohl und Eier als gute Lutein-/Zeaxanthin-Quellen; 12 Studien zeigten Verbesserung der Makula-Pigment-Optischen-Dichte (Surrogatmarker für AMD-Risiko). Statistische Signifikanz (p ≤ 0,05) für Trauben, Grünkohl und Pistazien; Goji-Beeren ohne Effekt auf Hypopigmentierung oder Drusen.",
+    transfer:"Internationale RCT-Evidenz, Ernährungsempfehlung unabhängig von Versicherungssystem auf Deutschland übertragbar."
+  },
+  {
+    journal:"Neurology", year:"2026", pmid:"43077650",
+    author:"Raccagni C et al.", pubdate:"22.12.2026",
+    added:"24.11.2026",
+    title:"Gangtraining bei atypischen Parkinson-Syndromen: Positive Alltagsergebnisse",
+    sum:"Randomisierte Studie mit 151 Patienten (85 mit atypischen Parkinsonian-Syndromen, 66 mit Parkinson-Krankheit) zum Vergleich gangfokussiertes vs. Standard-Physiotherapie über 2 Wochen stationär plus 5 Wochen zu Hause.",
+    result:"Selbstgewählte Gehgeschwindigkeit verbesserte sich in beiden Gruppen gleichermassen (p = 0,949). Positive Veränderungen in täglichen Mobilitätsmessungen zugunsten Gangtraining-Gruppe; Verbesserungen in Balance, klinischen Skalen und Patient-Reported Outcomes in beiden Gruppen. Intervention sicher und gut vertragen, keine Unterschiede in wahrgenommener funktioneller Behinderung zwischen Gruppen.",
+    transfer:"5-Länder-RCT (Österreich, Schweiz, Deutschland, Luxemburg), Versorgungsergebnis direkt auf deutsches Rehabilitationssetting übertragbar."
+  },
+  {
+    journal:"BMC Ophthalmol", year:"2026", pmid:"43133255",
+    author:"Ma W et al.", pubdate:"15.09.2026",
+    added:"03.12.2026",
+    title:"Anti-VEGF bei Myopie-CNV: Phakische Augen bessere OCT-Outcomes",
+    sum:"Retrospektive Kohortenstudie mit je 17 Augen pro Gruppe (pseudophakisch nach Kataraktoperation vs. phakisch mit Katarakt) zur Vergleich der Anti-VEGF-Therapieergebnisse bei hochmyoper chorioidaler Neovaskularisation.",
+    result:"Visusverbesserung bei phakischer Gruppe nach 6 und 12 Monaten signifikant, pseudophakische Gruppe nicht (p &lt; 0,05). Netzhautmittendickereduktion bei phakischen Augen gröβer in allen Zeitpunkten (3, 6, 12 Monate) mit statistischem Unterschied (p &lt; 0,05). Visus selbst ohne signifikanten Unterschied zwischen Gruppen; keine schweren Komplikationen.",
+    transfer:"China (Xi'an), Befund zu Anti-VEGF-Therapieergebnis auch auf deutsches Versorgungssetting übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2493,7 +2493,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"Podcast von Retina plus: Lasertherapie bei Netzhauterkrankungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/podcast-von-retina-plus-lasertherapie-bei-netzhauterkrankungen/"},
   {titel:"Patientensymposium zu AMD in Berlin: PRO RETINA beim DOG-Kongress", datum:"2026-09-10", url:"https://www.monitor-versorgungsforschung.de/news/patientensymposium-zu-amd-in-berlin-pro-retina-beim-dog-kongress/"},
