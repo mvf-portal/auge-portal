@@ -2413,62 +2413,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 02:32 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Ophthalmol", year:"2026", pmid:"43180880",
-    author:"Gotfredsen K et al.", pubdate:"08.12.2026",
-    added:"13.12.2026",
-    title:"Drusenverteilung bei Bluterkrankungen unterscheidet sich von Makuladegeneration",
-    sum:"Vergleich der Drusenverteilung (kleine Netzhautablagerungen) in der Netzhautperipherie bei Patienten mit Bluterkrankungen versus altersabhängiger Makuladegeneration mittels Bildgebung und Blutmarkern.",
-    result:"Patienten mit Myeloproliferationen hatten einen signifikant höheren Anteil peripherer Drusen als Patienten mit intermediärer Makuladegeneration (Differenz 0,33; 95%-KI 0,11–0,48; p=0,002). Blutmarker der Entzündung oder Tumorlast zeigten keine signifikanten Assoziationen. Das deutet auf ein möglicherweise distinktives Drusenmuster bei systemischer Entzündung hin.",
-    transfer:"Dänemark, prospektive Klinikdaten mit standardisierter Bildgebung"
+    journal:"Ophthalmol Ther", year:"2026", pmid:"43184987",
+    author:"Coco G et al.", pubdate:"14.12.2026",
+    added:"14.12.2026",
+    title:"Trockenes Auge beeinträchtigt Zuverlässigkeit der Gesichtsfeldprüfung bei Glaukom",
+    sum:"Retrospektive Querschnittsstudie an 155 Augen zur Assoziation von Symptomen und Zeichen des Trockenen Auges (Dry Eye) mit der Zuverlässigkeit von Gesichtsfeldmessungen und Augenverfolgungsmetriken bei Glaukomüberwachung.",
+    result:"Objektive Zeichen von Dry Eye (Hornhautfluoreszein-Färbung &gt;5/15) waren assoziiert mit höheren Fixationsverlusten und Fehlpositiven, während nur Symptome allein keine signifikanten Assoziationen zeigten. Hornhautfluoreszein-Färbung blieb in patientengruppierten Analysen unabhängig mit Fehlpositiven assoziiert (adjustiertes β=0,17 Prozentpunkte pro NEI-Punkt, 95% CI 0,03–0,32).",
+    transfer:"Italien, vergleichbare Glaukomversorgung in Universitäts-Augenkliniken"
   },
   {
-    journal:"Patient Prefer Adherence", year:"2026", pmid:"43180853",
-    author:"Awad R et al.", pubdate:"08.12.2026",
-    added:"13.12.2026",
-    title:"Augenchecks bei Diabetes: Wissen hilft, Überzeugungen aber nicht",
-    sum:"Untersuchung der Häufigkeit regelmäßiger Augenuntersuchungen bei erwachsenen Diabetikern und ihrer Assoziation mit Wissen über Netzhauterkrankung und psychologischen Überzeugungen (Health Belief Model).",
-    result:"Nur 26,2% (56/214) berichteten regelmäßige Kontrollen alle 6–12 Monate, aber 65,0% hatten jemals einen Augenarzt besucht. Wissensscores waren höher bei regelmäßigen Besuchern (7,04±2,17 vs. 5,08±3,09; p&lt;0,001) und unabhängig assoziiert (aOR 1,23 pro Punkt; p=0,007). Keines der sechs Health-Belief-Konstrukte zeigte signifikante Assoziation. Häufigste Barrieren: Zeitmangel (45,8%), Vergesslichkeit (40,2%), Kosten (30,4%).",
-    transfer:"Ägypten, Versorgungslücke vergleichbar mit Ländern ohne organisiertes Screening"
+    journal:"Retina", year:"2026", pmid:"43184034",
+    author:"Korkmaz A et al.", pubdate:"14.12.2026",
+    added:"14.12.2026",
+    title:"Implantierbares Teleskop bei Endstadium-AMD: Sehschärfe und Lebensqualität gebessert",
+    sum:"Retrospektive Fallserie mit 13 Augen bilateraler Endstadium-AMD, implantiert mit Smaller-Incision New-Generation Implantable Miniature Telescope (SING IMT), Nachbeobachtung 11,6±5,2 Monate; Messungen: BCVA, CNVA, Endothelzelldichte, NEI VFQ-25-Scores.",
+    result:"BCVA verbessert sich von 20/250 (1,09±0,16 logMAR) auf 20/125 (0,82±0,22 logMAR), p=0,0002; 12/13 Augen ≥10 ETDRS-Buchstaben Verbesserung. CNVA von 2,32±0,26 auf 1,88±0,31 logMAR (p=0,001); 11/13 Augen ≥3 Jaeger-Stufen Verbesserung. Endothelzelldichte fällt um 7,8% (p=0,0002), keine Hornhautdekompensation. NEI VFQ-25 composite Score: 50,4±6,7 auf 62,6±6,2. Ein Auge benötigte IOL-Repositionierung.",
+    transfer:"Türkei, spezialisiertes Zentrum; hochselektives Verfahren für deutsche AMD-Patienten mit verfügbaren Ressourcen prüfbar"
   },
   {
-    journal:"Clin Ophthalmol", year:"2026", pmid:"43180741",
-    author:"Karri VR et al.", pubdate:"08.12.2026",
-    added:"13.12.2026",
-    title:"Augenarzt-Verlegungen aus Notaufnahmen: Interfacility-Transfer stärkster Prädiktor",
-    sum:"Analyse von 3984 Notaufnahme-Patienten mit Augendiagnose an einer US-Uniklinik (2017–2022) zur Identifikation von Faktoren, die zur formalen Augenarzt-Konsultation führen.",
-    result:"Formale Konsultation in 41,3% (1645/3984 Fälle). Stärkste Prädiktoren im Vergleich zu Selbstverweisung: Interfacility-Transfer (aOR 7,30; 95%-KI 5,42–9,84), Optometristen-Zuweisung (aOR 4,77; 95%-KI 2,61–8,72), auswärtiger Augenarzt (aOR 3,72; 95%-KI 2,65–5,23). Schwarze Rasse, Medicaid und Medicare waren mit niedrigeren Konsultationsquoten assoziiert (Disparitäten). Modell AUC 0,800.",
-    transfer:"USA, Gesundheitssystem grundlegend anders; Disparität-Befund teilweise übertragbar"
+    journal:"Curr Eye Res", year:"2026", pmid:"43182148",
+    author:"Ye H et al.", pubdate:"13.12.2026",
+    added:"14.12.2026",
+    title:"Sklerale Verstärkung bei hoher Myopie mit Exotropie: Verbesserte Netzhautdurchblutung",
+    sum:"Prospektive Studie an 62 Kindern (124 Augen) mit hochgradiger Myopie, kombiniert mit Schielchirurgie und posteriorer skleraler Verstärkung (PSR), Nachbeobachtung ≥6 Monate; OCT-Angiografie (OCTA)-abgeleitete Gefäßdichte und Exotropie-Winkel gemessen.",
+    result:"Exotropie-Winkel reduziert signifikant (Mittelwert -38 Prismendioptrien, p&lt;0,001). Gefäßdichte in Foveola und superiorem Parafovealareal nahm in oberflächlichem und tiefem Kapillarplexus signifikant zu (alle p&lt;0,05). Foveale avaskuläre Zone-Fläche signifikant verkleinert (oberflächlicher Plexus stärker). Visus (logMAR) und Achsenlänge unverändert. Kontrastempfindlichkeit bei hohen Raumfrequenzen verbessert (p&lt;0,05).",
+    transfer:"China, Kinderaugenklinik; Versorgungsmodell nicht direkt auf Deutschland übertragbar"
   },
   {
-    journal:"J Clin Med", year:"2026", pmid:"43175533",
-    author:"Yoo G et al.", pubdate:"05.12.2026",
+    journal:"Ophthalmol Glaucoma", year:"2026", pmid:"43180166",
+    author:"Lee K et al.", pubdate:"12.12.2026",
     added:"12.12.2026",
-    title:"Blutlymphozytenzahl vorhersagt Behandlungsintensität bei CMV-Netzhautentzündung",
-    sum:"Prüfung, ob Blutparameter (Lymphozyten-, Neutrophilenzahl) bei Patienten mit Cytomegalovirus-Netzhautentzündung ohne HIV die notwendige Zahl intravitrealer Injektionen vorhersagen und ob die Viruseradikation im Blut der Klärung in der Augenkammer vorausgeht.",
-    result:"Niedrige absolute Lymphozytenzahl (ALC) bei Diagnose korrelierte signifikant mit mehr Injektionen (r=−0,604; p=0,004). Patienten mit ALC &lt;100 Zellen/μL benötigten deutlich mehr Injektionen als die mit ALC ≥100 Zellen/μL (Median 20,0 vs. 6,5; p=0,003). Blut-PCR-Clearance ging in 79,2% voraus (Median 32-Tage-Verzögerung). Viruskonzentrationen bei Diagnose zeigten keine signifikante Vorhersagekraft.",
-    transfer:"Südkorea, Routinelabordaten übertragbar auf deutsche Versorgung"
+    title:"Kontrastempfindlichkeit korreliert mit Glaukomforschreiten stärker als Sehschärfe",
+    sum:"Prospektive Longitudinalstudie an 117 Augen aus der Advanced Glaucoma Progression Study mit ≥4 Kontrastempfindlichkeitsmessungen über 5 Jahre; Korrelation mit Gesichtsfeldverschlechterung (MD-Slope &lt;-0,5 dB/Jahr, p&lt;0,05) und Visusverlust (logMAR ≥0,2).",
+    result:"Kontrastempfindlichkeit bei 6 cpd und AULCSF (area under log contrast sensitivity function) korrelieren signifikant mit Gesichtsfeld-Slopes (CS-6: ρ=0,214–0,289; AULCSF: ρ=0,219–0,269; FDR-korrigiert p≤0,040). 25 Augen (21,4%) zeigten Gesichtsfeldforschreiten; diese wiesen schnellere Kontrastempfindlichkeitsabnahme auf als nicht-progrediente Augen (z.B. CS-6: -0,46 vs. -0,15 Einheiten/Jahr, p=0,043; AULCSF: -0,22 vs. -0,09, p=0,012). Visusverlust (6,8%) nur bei CS-6 assoziiert (-0,48 vs. -0,15 Einheiten/Jahr, p=0,023).",
+    transfer:"USA, spezialisiertes Glaukomzentrum; Funktionsprüfung als Ergänzung zu Gesichtsfeldperimetrie in deutscher Versorgung einsetzbar"
   },
   {
-    journal:"J Clin Med", year:"2026", pmid:"43175380",
-    author:"Vilchez-Chavez A et al.", pubdate:"01.12.2026",
-    added:"12.12.2026",
-    title:"Zahnfleischerkrankung und Glaukom: Systematische Übersicht ohne evidenten Zusammenhang",
-    sum:"Systematische Übersicht zu Assoziationen zwischen Parodontitis und Glaukom in Erwachsenen; Auswertung von Kohorten-, Fall-Kontroll- und Querschnittsstudien mit insgesamt 1,15 Mio. Probanden.",
-    result:"Sechs Studien eingeschlossen (3 Kohorten, 1 Fall-Kontroll-, 2 Querschnitt). Kohortenstudien: RR 0,69 (95%-KI 0,17–2,72; I²=100%). Fall-Kontroll: OR 1,10 (95%-KI 0,56–2,16). Querschnitt: OR 2,53 (95%-KI 1,66–3,87; I²=88%). Hohe Heterogenität und unterschiedliche Diagnostikmethoden. Fazit: Unzureichende Evidenz für einen Zusammenhang.",
-    transfer:"Peru, Spanien, Systematische Übersicht mit internationalen Daten"
+    journal:"Ann Afr Med", year:"2026", pmid:"43184345",
+    author:"Kotecha MR et al.", pubdate:"11.12.2026",
+    added:"14.12.2026",
+    title:"Weiche Katarakte: Phakoemulsifikation mit Endothelzellenerhalt und schnelle Sehkraftwiederherstellung",
+    sum:"Prospektive Kohortenstudie an 145 Augen mit weichen Katarakten (Kernsklerose Grad 1–2 oder posteriore subkapsuläre/kortikale Trübung), September 2023–März 2025, spezialisierte Phako-Protokolle mit niedrigen Ultraschall-Parametern; Visus und Endothelzelldichte dokumentiert bis 6 Wochen.",
+    result:"Alter 58,3±9,6 Jahre, 64,1% weiblich; alle endocapsulär phakoemulsifiziert (95,9%), 2,8-mm-Schnitt in 64,1%; effective phacoemulsification time &gt;15 s in 76,6%. Posteriore Kapselruptur 2,1%. Nach 6 Wochen: unkorrigierte VA 6/9 oder besser in 94,5% (29,7% erreichten 6/6 unaided), best-korrigierte VA 6/6 in 44,8% am Tag 7. Endothelzelldichte &gt;2500 Zellen/mm² in 58,6% erhalten, 57,9% mit &lt;5% Zellverlust.",
+    transfer:"Indien, Tertiärklinik; Phako-Protokolle übertragbar auf deutsche Ambulatoriumspraxis"
   },
   {
-    journal:"J Clin Med", year:"2026", pmid:"43175164",
-    author:"Tomiyama T et al.", pubdate:"24.11.2026",
+    journal:"J Ophthalmol", year:"2026", pmid:"43178559",
+    author:"Kizilay O et al.", pubdate:"10.12.2026",
     added:"12.12.2026",
-    title:"Glaskörperoperation bei Netzauthautverwachsungen verbessert Sehkraft signifikant",
-    sum:"Auswertung der Sehschärfe und OCT-Morphologie vor und nach Glaskörperoperation bei Patienten mit Netzhauthautverwachsungen und Fovoeschisis (Netzhatauftrennung in der Sehgrube).",
-    result:"Sehschärfe verbesserte sich von 0,29±0,30 auf 0,07±0,24 logMAR (p&lt;0,001). Fovoeschisis-Prävalenz sank von 100% auf 31,1%, innere Zysten von 30,1% auf 8,9%, Epiretinale Proliferation von 27% auf 6,7% (alle p&lt;0,05). Präoperative Sehschärfe war einziger unabhängiger Prädiktor für postoperatives Ergebnis (β=0,594; p&lt;0,05).",
-    transfer:"Japan, Operationstechnik und Ergebnisdokumentation international standardisiert"
+    title:"Anti-VEGF-Monotherapie bei Frühgeborenenretinopathie: Wiederbehandlung und langfristiger Erfolg",
+    sum:"Retrospektive Analyse von 256 Frühgeborenen mit verschiedenen Formen der Retinopathia praematurorum (ROP), die mit intravitrealer Bevacizumab-Injektion behandelt wurden und bis mindestens 70 Wochen postmenstruelles Alter nachbeobachtet wurden.",
+    result:"Gesamtwiederbehandlungsrate 6,6% (12 Augen mit wiederholter Anti-VEGF, 5 mit Laser). Nach ROP-Typ: 5,0% bei Typ-1-Präthreshold, 4,5% bei Threshold, 13,3% bei aggressiver ROP – Unterschied nicht statistisch signifikant (p=0,059). Vaskuläre Reifung abgeschlossen in 188/239 Augen ohne Wiederbehandlung. Keine signifikanten Unterschiede in Refraktion oder krankheitsfreiem Überleben zwischen Gruppen.",
+    transfer:"Türkei, tertiäres Zentrum; Versorgungsstruktur für ROP-Screening unterscheidet sich von Deutschland"
+  },
+  {
+    journal:"PLoS One", year:"2026", pmid:"43123847",
+    author:"Bettinelli M et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Rot-Grün-Farbmangel und Schulbuchdesign behindern Lernfähigkeit",
+    sum:"Qualitative Analyse von 985 italienischen Schulbüchern (Klassen 1–4, 2024/25) zu Barrieren für Schüler mit Farbfehlsichtigkeit (CVD); 13 Verlage, 28 gescreent; Rot-Grün-Kombinationen und farbkodierte Aufgaben untersucht, Vischeck-Simulation für Protanopie verwendet.",
+    result:"Rot-Grün-Paarungen weit verbreitet (besonders Italienisch, Mathematik, Fremdsprachen). Viele Aufgaben nutzen Farbe als einzigen Informationsträger – für CVD-Schüler unmöglich oder fehlinterpretierbar. Konsequenz: Lernbeeinträchtigung und Bewertungsfehler. Forderung: Essenzielle Informationen nicht allein durch Farbe vermitteln.",
+    transfer:"Italien, vergleichbare Schulinfrastruktur; universelles Design-Prinzip für Bildungsgerechtigkeit übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2479,7 +2488,7 @@ const RADAR_STAND = "14.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#auge";
 const RADAR_EIGENES = 16;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-03-10"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2493,7 +2502,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "14.12.2026";
+const NEWS_STAND = "15.12.2026";
 const NEWS = [
   {titel:"Podcast von Retina plus: Lasertherapie bei Netzhauterkrankungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/podcast-von-retina-plus-lasertherapie-bei-netzhauterkrankungen/"},
   {titel:"Patientensymposium zu AMD in Berlin: PRO RETINA beim DOG-Kongress", datum:"2026-09-10", url:"https://www.monitor-versorgungsforschung.de/news/patientensymposium-zu-amd-in-berlin-pro-retina-beim-dog-kongress/"},
@@ -2502,7 +2511,9 @@ const NEWS = [
 
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const PRESSE = [];
+const PRESSE = [
+  {titel:"Neue Behandlungsmöglichkeit für trockene Makuladegeneration", datum:"2026-12-14", url:"https://www.presseportal.de/pm/180848/6409899", quelle:"presseportal.de"},
+];
 // === PRESSE-BLOCK-ENDE ===
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
