@@ -1,32 +1,31 @@
 {
  "hub": "Knowledge-Hub Augenheilkunde",
  "domain": "auge.m-vf.de",
- "datum": "2026-12-15",
+ "datum": "2026-12-16",
  "stand": "terminiert",
- "titel": "MVF Augenheilkunde-Newsletter 15.12.2026",
- "betreff": "Neueste Studien - Augenheilkunde – 15. Dezember 2026",
- "anzahl": 7,
+ "titel": "MVF Augenheilkunde-Newsletter 16.12.2026",
+ "betreff": "Neueste Studien - Augenheilkunde – 16. Dezember 2026",
+ "anzahl": 6,
  "pmids": [
-  "43184987",
-  "43184345",
-  "43184034",
-  "43182148",
-  "43180166",
-  "43178559",
-  "43123847"
+  "43190677",
+  "43188110",
+  "43187290",
+  "43187289",
+  "43187288",
+  "43186881"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100606",
- "termin_utc": "2026-12-15T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100632",
+ "termin_utc": "2026-12-16T09:00:00+00:00",
  "empfaenger": 2,
- "listengroesse": 5843,
+ "listengroesse": 5844,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
   "bekannt": 60,
-  "pool": 52,
-  "gewaehlt": 7,
-  "neu": 7
+  "pool": 53,
+  "gewaehlt": 6,
+  "neu": 6
  },
  "rubriken": {
   "news": "51979780112eca4d"

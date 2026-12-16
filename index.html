@@ -2413,71 +2413,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "15. Dez. 2026, 02:32 Uhr";
+const SNAP_DATE = "16. Dez. 2026, 03:17 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Ophthalmol Ther", year:"2026", pmid:"43184987",
-    author:"Coco G et al.", pubdate:"14.12.2026",
+    journal:"Retina", year:"2026", pmid:"43190677",
+    author:"Shimmyo M et al.", pubdate:"15.12.2026",
+    added:"15.12.2026",
+    title:"Faricimab reduziert Mikroaneurysmen um 81-84% und verbessert Sehschärfe bei diabetischem Makulaödem",
+    sum:"Retrospektive multizentrische Studie mit 97 Augen (77 Patienten) zur Bewertung von Veränderungen bei Mikroaneurysmen, DR-Schweregrad und klinischen Outcomes nach intravitrealer Faricimab-Behandlung (6,0 mg) bei diabetischem Makulaödem.",
+    result:"Woche 52: BCVA verbesserte sich signifikant von 0,20 auf 0,10 logMAR (etwa 20/32 auf 20/25 Snellen; p&lt;0,01). Mittlere Reduktion der Mikroaneurysmen: 81,3% (MA-dominant) und 84,4% (non-MA-dominant; p=0,32). Zentrale Netzhautdicke sank signifikant in allen Gruppen (p&lt;0,01). Behandlungsnaive Augen zeigten größere VA-Verbesserung als vortherapierte (p&lt;0,01).",
+    transfer:"Japan (multizentrisch), Real-World-Evidenz außerhalb von RCTs; Anti-VEGF-Wechsel erfordert GKV-EBM-Regelung."
+  },
+  {
+    journal:"Br J Ophthalmol", year:"2026", pmid:"43187288",
+    author:"D'Andrea L et al.", pubdate:"14.12.2026",
     added:"14.12.2026",
-    title:"Trockenes Auge beeinträchtigt Zuverlässigkeit der Gesichtsfeldprüfung bei Glaukom",
-    sum:"Retrospektive Querschnittsstudie an 155 Augen zur Assoziation von Symptomen und Zeichen des Trockenen Auges (Dry Eye) mit der Zuverlässigkeit von Gesichtsfeldmessungen und Augenverfolgungsmetriken bei Glaukomüberwachung.",
-    result:"Objektive Zeichen von Dry Eye (Hornhautfluoreszein-Färbung &gt;5/15) waren assoziiert mit höheren Fixationsverlusten und Fehlpositiven, während nur Symptome allein keine signifikanten Assoziationen zeigten. Hornhautfluoreszein-Färbung blieb in patientengruppierten Analysen unabhängig mit Fehlpositiven assoziiert (adjustiertes β=0,17 Prozentpunkte pro NEI-Punkt, 95% CI 0,03–0,32).",
-    transfer:"Italien, vergleichbare Glaukomversorgung in Universitäts-Augenkliniken"
+    title:"Atropin-Augentropfen bremsen Myopiefortschreitung bei Kindern um bis zu 24% pro Jahr",
+    sum:"Metaanalyse von 17 randomisierten kontrollierten Studien mit über 4.000 Kindern zur Wirksamkeit topischer Atropinkonzentrationen (0,01%-0,05%) bei der Myopiebremsung.",
+    result:"Bei 24 Monaten verringerte Atropin die Achsenlängen-Zunahme um 0,24 mm (95% KI -0,34 bis -0,13; p&lt;0,00001) und die Myopieprogression um 0,60 D (95% KI 0,29-0,91; p=0,0001). Niedrige Konzentrationen (0,01%-0,05%) zeigten dosis-abhängige Effekte mit besserer Verträglichkeit.",
+    transfer:"Globale Evidenz aus RCTs, Effekte unabhängig von geografischer Region."
   },
   {
-    journal:"Retina", year:"2026", pmid:"43184034",
-    author:"Korkmaz A et al.", pubdate:"14.12.2026",
+    journal:"Br J Ophthalmol", year:"2026", pmid:"43187290",
+    author:"Ferrara M et al.", pubdate:"14.12.2026",
     added:"14.12.2026",
-    title:"Implantierbares Teleskop bei Endstadium-AMD: Sehschärfe und Lebensqualität gebessert",
-    sum:"Retrospektive Fallserie mit 13 Augen bilateraler Endstadium-AMD, implantiert mit Smaller-Incision New-Generation Implantable Miniature Telescope (SING IMT), Nachbeobachtung 11,6±5,2 Monate; Messungen: BCVA, CNVA, Endothelzelldichte, NEI VFQ-25-Scores.",
-    result:"BCVA verbessert sich von 20/250 (1,09±0,16 logMAR) auf 20/125 (0,82±0,22 logMAR), p=0,0002; 12/13 Augen ≥10 ETDRS-Buchstaben Verbesserung. CNVA von 2,32±0,26 auf 1,88±0,31 logMAR (p=0,001); 11/13 Augen ≥3 Jaeger-Stufen Verbesserung. Endothelzelldichte fällt um 7,8% (p=0,0002), keine Hornhautdekompensation. NEI VFQ-25 composite Score: 50,4±6,7 auf 62,6±6,2. Ein Auge benötigte IOL-Repositionierung.",
-    transfer:"Türkei, spezialisiertes Zentrum; hochselektives Verfahren für deutsche AMD-Patienten mit verfügbaren Ressourcen prüfbar"
+    title:"Internationale Delphi-Konsens zu perioperativer Versorgung bei Kataraktoperation",
+    sum:"Modifizierte Delphi-Methode mit 16 erfahrenen Kataraktchirurgen aus 14 Ländern zur Entwicklung evidenzgestützter Empfehlungen für perioperative Therapie in der Kataraktchirurgie mit Risikoschichtung.",
+    result:"Konsens (≥80%) wurde bei 10 von 17 kategorischen Punkten in Runde 1 erreicht. Starke Übereinstimmung: Verzicht auf präoperative Therapie bei niedrigem Risiko, universelle 5%-Povidon-Jod-Antisepsis und intrakamerale Antibiotika. Bei hohem Risiko: periokuläre Kortikosteroide, bei schwerem Meibom-Dysfunktion orales Doxycyclin; anhaltende Meinungsverschiedenheit zu postoperativen NSAIDs.",
+    transfer:"Internationale Konsensgruppe, europäische Mehrheit (UK, Spanien, Ungarn, Polen); Deutschland-Transfer durch Harmonisierung mit EBM-Standards erforderlich."
   },
   {
-    journal:"Curr Eye Res", year:"2026", pmid:"43182148",
-    author:"Ye H et al.", pubdate:"13.12.2026",
+    journal:"Br J Ophthalmol", year:"2026", pmid:"43187289",
+    author:"Lykkebirk L et al.", pubdate:"14.12.2026",
     added:"14.12.2026",
-    title:"Sklerale Verstärkung bei hoher Myopie mit Exotropie: Verbesserte Netzhautdurchblutung",
-    sum:"Prospektive Studie an 62 Kindern (124 Augen) mit hochgradiger Myopie, kombiniert mit Schielchirurgie und posteriorer skleraler Verstärkung (PSR), Nachbeobachtung ≥6 Monate; OCT-Angiografie (OCTA)-abgeleitete Gefäßdichte und Exotropie-Winkel gemessen.",
-    result:"Exotropie-Winkel reduziert signifikant (Mittelwert -38 Prismendioptrien, p&lt;0,001). Gefäßdichte in Foveola und superiorem Parafovealareal nahm in oberflächlichem und tiefem Kapillarplexus signifikant zu (alle p&lt;0,05). Foveale avaskuläre Zone-Fläche signifikant verkleinert (oberflächlicher Plexus stärker). Visus (logMAR) und Achsenlänge unverändert. Kontrastempfindlichkeit bei hohen Raumfrequenzen verbessert (p&lt;0,05).",
-    transfer:"China, Kinderaugenklinik; Versorgungsmodell nicht direkt auf Deutschland übertragbar"
+    title:"NARROW-Kohortenstudie: 15% mit Optikusdrusen, niedrigeres kardiovaskuläres Risiko bei Drusen-Patienten",
+    sum:"Prospektive multizentrische Kohortenstudie mit 159 Patienten mit akuter nicht-arteriitischer vorderer ischämischer Optikusneuropathie (NAION) aus 14 Zentren in 8 Ländern.",
+    result:"Optikusdrusen wurden bei 15% identifiziert, gehäuft bei jüngeren Patienten (55 vs. 63 Jahre; p=0,001), mit kleinerer Cup-to-Disc-Ratio (0,1 vs. 0,2; p&lt;0,001) und niedrigerem kardiovaskulären Risiko (1 vs. 2 Risikofaktoren; p=0,014). Mittlere BCVA: 79 Buchstaben (56-85), mittlere MD: -14 dB (-18 bis -8).",
+    transfer:"Europäische Beteiligung (Dänemark, Frankreich), internationale Multicenter-Kohortenstudie."
   },
   {
-    journal:"Ophthalmol Glaucoma", year:"2026", pmid:"43180166",
-    author:"Lee K et al.", pubdate:"12.12.2026",
-    added:"12.12.2026",
-    title:"Kontrastempfindlichkeit korreliert mit Glaukomforschreiten stärker als Sehschärfe",
-    sum:"Prospektive Longitudinalstudie an 117 Augen aus der Advanced Glaucoma Progression Study mit ≥4 Kontrastempfindlichkeitsmessungen über 5 Jahre; Korrelation mit Gesichtsfeldverschlechterung (MD-Slope &lt;-0,5 dB/Jahr, p&lt;0,05) und Visusverlust (logMAR ≥0,2).",
-    result:"Kontrastempfindlichkeit bei 6 cpd und AULCSF (area under log contrast sensitivity function) korrelieren signifikant mit Gesichtsfeld-Slopes (CS-6: ρ=0,214–0,289; AULCSF: ρ=0,219–0,269; FDR-korrigiert p≤0,040). 25 Augen (21,4%) zeigten Gesichtsfeldforschreiten; diese wiesen schnellere Kontrastempfindlichkeitsabnahme auf als nicht-progrediente Augen (z.B. CS-6: -0,46 vs. -0,15 Einheiten/Jahr, p=0,043; AULCSF: -0,22 vs. -0,09, p=0,012). Visusverlust (6,8%) nur bei CS-6 assoziiert (-0,48 vs. -0,15 Einheiten/Jahr, p=0,023).",
-    transfer:"USA, spezialisiertes Glaukomzentrum; Funktionsprüfung als Ergänzung zu Gesichtsfeldperimetrie in deutscher Versorgung einsetzbar"
-  },
-  {
-    journal:"Ann Afr Med", year:"2026", pmid:"43184345",
-    author:"Kotecha MR et al.", pubdate:"11.12.2026",
+    journal:"Asia Pac J Ophthalmol (Phila)", year:"2026", pmid:"43186881",
+    author:"He M et al.", pubdate:"14.12.2026",
     added:"14.12.2026",
-    title:"Weiche Katarakte: Phakoemulsifikation mit Endothelzellenerhalt und schnelle Sehkraftwiederherstellung",
-    sum:"Prospektive Kohortenstudie an 145 Augen mit weichen Katarakten (Kernsklerose Grad 1–2 oder posteriore subkapsuläre/kortikale Trübung), September 2023–März 2025, spezialisierte Phako-Protokolle mit niedrigen Ultraschall-Parametern; Visus und Endothelzelldichte dokumentiert bis 6 Wochen.",
-    result:"Alter 58,3±9,6 Jahre, 64,1% weiblich; alle endocapsulär phakoemulsifiziert (95,9%), 2,8-mm-Schnitt in 64,1%; effective phacoemulsification time &gt;15 s in 76,6%. Posteriore Kapselruptur 2,1%. Nach 6 Wochen: unkorrigierte VA 6/9 oder besser in 94,5% (29,7% erreichten 6/6 unaided), best-korrigierte VA 6/6 in 44,8% am Tag 7. Endothelzelldichte &gt;2500 Zellen/mm² in 58,6% erhalten, 57,9% mit &lt;5% Zellverlust.",
-    transfer:"Indien, Tertiärklinik; Phako-Protokolle übertragbar auf deutsche Ambulatoriumspraxis"
+    title:"KI-Modell ohne Zykloplegie stratifiziert Myopie-Risiko mit AUROC 0,957 bei Ein-Jahres-Prognose",
+    sum:"Entwicklung und Validierung eines noncycloplegischen multimodalen KI-Modells zur Klassifikation aktueller Myopie-Schweregrad und Risikostratifizierung für Myopie-Onset in der Lhasa-Childhood-Eye-Study (LCES) mit Leave-one-center-out-Validierung über 7 Zentren.",
+    result:"Für aktuelle Myopie-Schweregrad: 77,66% Genauigkeit, 80,40% Makro-F1-Score (Fehler ≥2 Dioptrien in nur 0,29%). Für Incident moderate-to-worse Myopie: AUROCs von 0,957 (1 Jahr), 0,871 (3 Jahre), 0,812 (4 Jahre). Zusätzliche Fundus-Merkmale erhöhten AUROC um 0,033-0,061 je nach Aufgabe.",
+    transfer:"China (Lhasa-Kohort), externe Validierung über Lhasa-Kohort hinaus erforderlich."
   },
   {
-    journal:"J Ophthalmol", year:"2026", pmid:"43178559",
-    author:"Kizilay O et al.", pubdate:"10.12.2026",
-    added:"12.12.2026",
-    title:"Anti-VEGF-Monotherapie bei Frühgeborenenretinopathie: Wiederbehandlung und langfristiger Erfolg",
-    sum:"Retrospektive Analyse von 256 Frühgeborenen mit verschiedenen Formen der Retinopathia praematurorum (ROP), die mit intravitrealer Bevacizumab-Injektion behandelt wurden und bis mindestens 70 Wochen postmenstruelles Alter nachbeobachtet wurden.",
-    result:"Gesamtwiederbehandlungsrate 6,6% (12 Augen mit wiederholter Anti-VEGF, 5 mit Laser). Nach ROP-Typ: 5,0% bei Typ-1-Präthreshold, 4,5% bei Threshold, 13,3% bei aggressiver ROP – Unterschied nicht statistisch signifikant (p=0,059). Vaskuläre Reifung abgeschlossen in 188/239 Augen ohne Wiederbehandlung. Keine signifikanten Unterschiede in Refraktion oder krankheitsfreiem Überleben zwischen Gruppen.",
-    transfer:"Türkei, tertiäres Zentrum; Versorgungsstruktur für ROP-Screening unterscheidet sich von Deutschland"
-  },
-  {
-    journal:"PLoS One", year:"2026", pmid:"43123847",
-    author:"Bettinelli M et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Rot-Grün-Farbmangel und Schulbuchdesign behindern Lernfähigkeit",
-    sum:"Qualitative Analyse von 985 italienischen Schulbüchern (Klassen 1–4, 2024/25) zu Barrieren für Schüler mit Farbfehlsichtigkeit (CVD); 13 Verlage, 28 gescreent; Rot-Grün-Kombinationen und farbkodierte Aufgaben untersucht, Vischeck-Simulation für Protanopie verwendet.",
-    result:"Rot-Grün-Paarungen weit verbreitet (besonders Italienisch, Mathematik, Fremdsprachen). Viele Aufgaben nutzen Farbe als einzigen Informationsträger – für CVD-Schüler unmöglich oder fehlinterpretierbar. Konsequenz: Lernbeeinträchtigung und Bewertungsfehler. Forderung: Essenzielle Informationen nicht allein durch Farbe vermitteln.",
-    transfer:"Italien, vergleichbare Schulinfrastruktur; universelles Design-Prinzip für Bildungsgerechtigkeit übertragbar"
+    journal:"BMC Ophthalmol", year:"2026", pmid:"43188110",
+    author:"Ghafarian S et al.", pubdate:"12.12.2026",
+    added:"14.12.2026",
+    title:"Mid-Iris-Atrophie vorhersagbar, erhöht Komplikationsrisiko bei Kataraktoperation auf 64,7%",
+    sum:"Prospektive Beobachtungsstudie mit 48 Augen (17 MIA, 31 Kontrollen) zur Assoziation zwischen Iris-Morphologie, Iris-Biomechanik, pharmakologischer Mydriasis und intraoperativen Outcomes bei Phakoemulsifikation.",
+    result:"Iris-Dicke war signifikant reduziert bei 2 mm vom Pupillenrand in MIA-Augen (298 ± 44 μm vs. 337 ± 62 μm; p=0,047). MIA-Augen zeigten höheren Iris-Oberflächen-Irregularitäts-Index (0,922 ± 0,017 vs. 0,886 ± 0,052; p=0,007) und kleinere postdilatative Pupillengröße (p&lt;0,001). Intraoperative Ereignisse traten ausschließlich in MIA-Gruppe auf (64,7% vs. 0%; Fisher p&lt;0,0001); Operationsdauer signifikant länger (338,9 ± 72,8 vs. 289,6 ± 54,3 s; p=0,022).",
+    transfer:"Iran (Teheran), strukturelle Iris-Änderung als Risikofaktor für deutsches ambulantes Operieren relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2502,7 +2493,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "15.12.2026";
+const NEWS_STAND = "16.12.2026";
 const NEWS = [
   {titel:"Podcast von Retina plus: Lasertherapie bei Netzhauterkrankungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/podcast-von-retina-plus-lasertherapie-bei-netzhauterkrankungen/"},
   {titel:"Patientensymposium zu AMD in Berlin: PRO RETINA beim DOG-Kongress", datum:"2026-09-10", url:"https://www.monitor-versorgungsforschung.de/news/patientensymposium-zu-amd-in-berlin-pro-retina-beim-dog-kongress/"},
