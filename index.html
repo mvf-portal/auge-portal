@@ -2413,7 +2413,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "17. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "17. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2424,6 +2424,15 @@ const STUDIES = [
     sum:"Bevölkerungsbasierte nationale Registerstudie untersuchte die chirurgisch behandelte primäre Netzhautablösung in Finnland über 23 Jahre mit Daten aus dem nationalen Gesundheitsregister.",
     result:"Die adjustierte jährliche Inzidenz stieg von 13,28 auf 19,67 pro 100.000 (2000–2022). Das Alter bei Operation stieg von 59,7 auf 63,1 Jahre (p&lt;0,001), der Männer-Anteil von 54,5% auf 63,8% (p&lt;0,001). Höchstes Inzidenz-Ratio in der 65–69-Jahre-Gruppe (IRR 6,17; 95% CI 5,47–6,95); Männer hatten 1,72fach höheres Risiko.",
     transfer:"Finnland, vergleichbares Versicherungssystem; europäische Versorgungsrealität mit Datenqualität"
+  },
+  {
+    journal:"Rheumatology (Oxford)", year:"2026", pmid:"43194523",
+    author:"Secada-Gómez C et al.", pubdate:"15.12.2026",
+    added:"16.12.2026",
+    title:"Bimekizumab reduziert anteriore Uveitis-Schübe bei axialer SpA",
+    sum:"Multizentrische Real-World-Studie aus spanischen Rheumakliniken evaluierte die Wirksamkeit von Bimekizumab (IL-17A/IL-17F-Inhibitor) auf Uveitis-Schübe bei 84 Patienten mit axialer SpA/PsA und therapierefraktärer Uveitis (Median 3 Vortherapien, 9 Monate Follow-up).",
+    result:"Uveitis-Schub-Raten sanken von 17,0 auf 4,6 pro 100 Personenjahre (p=0,023; 95% CI 3,3–9,5). Verbesserung unabhängig von vorherigen Biologika-Versagen, einschließlich IL-17A-Inhibitoren. 12 Patienten entwickelten orale Kandidose; 19% beendeten Therapie wegen Nebenwirkungen.",
+    transfer:"Spanische Kliniken mit öffentlichem Versicherungssystem; Ergebnisse für deutsches Rheuma-Versorgungssetting übertragbar"
   },
   {
     journal:"Eye (Lond)", year:"2026", pmid:"43193565",
@@ -2444,15 +2453,6 @@ const STUDIES = [
     transfer:"Internationale Daten, methodisch hochwertig; Verfahren und Messprinzipien in Deutschland anwendbar"
   },
   {
-    journal:"Rheumatology (Oxford)", year:"2026", pmid:"43194523",
-    author:"Secada-Gómez C et al.", pubdate:"15.12.2026",
-    added:"16.12.2026",
-    title:"Bimekizumab reduziert anteriore Uveitis-Schübe bei axialer SpA",
-    sum:"Multizentrische Real-World-Studie aus spanischen Rheumakliniken evaluierte die Wirksamkeit von Bimekizumab (IL-17A/IL-17F-Inhibitor) auf Uveitis-Schübe bei 84 Patienten mit axialer SpA/PsA und therapierefraktärer Uveitis (Median 3 Vortherapien, 9 Monate Follow-up).",
-    result:"Uveitis-Schub-Raten sanken von 17,0 auf 4,6 pro 100 Personenjahre (p=0,023; 95% CI 3,3–9,5). Verbesserung unabhängig von vorherigen Biologika-Versagen, einschließlich IL-17A-Inhibitoren. 12 Patienten entwickelten orale Kandidose; 19% beendeten Therapie wegen Nebenwirkungen.",
-    transfer:"Spanische Kliniken mit öffentlichem Versicherungssystem; Ergebnisse für deutsches Rheuma-Versorgungssetting übertragbar"
-  },
-  {
     journal:"Front Med (Lausanne)", year:"2026", pmid:"43189563",
     author:"Chen C et al.", pubdate:"30.11.2026",
     added:"15.12.2026",
@@ -2461,20 +2461,29 @@ const STUDIES = [
     result:"Nach 12 Monaten: RLRL führte zu geringster axialer Längung (+0,090 mm; 95% CI +0,048–+0,132) versus Hochapertur-Linsen (+0,192 mm), Ortho-K (+0,214 mm) und Standardlinsen (+0,398 mm). RLRL zeigte frühe Verkürzung &gt;0,05 mm bei 52,3% der Augen in Monat 3, persistent bei 25% in Monat 12. Relative Effizienz RLRL vs. Standard: 77,4% für Achse, 75,2% für Refraktion. Keine unerwünschten Ereignisse.",
     transfer:"China, Real-World-Daten; Methodik international reproduzierbar, Verfügbarkeit in Deutschland zu prüfen"
   },
+  {
+    journal:"Ophthalmol Retina", year:"2026", pmid:"43192765",
+    author:"Tsui E et al.", pubdate:"15.12.2026",
+    added:"15.12.2026",
+    title:"Multimodale Bildgebung bei akuter Netzhautnekrose: Konsensus-Leitlinie für Diagnose und Aktivitätskontrolle",
+    sum:"Internationale Expertengruppe definierte standardisierte Bildgebungskriterien für Diagnose, Aktivitätsbeurteilung und Komplikationserkennung bei akuter Netzhautnekrose mittels CFP, FAF, FFA und OCT.",
+    result:"Aktive ARN-Diagnose bleibt klinisch, aber multimodale Bildgebung (besonders CFP, FAF, FFA, OCT) ergänzt Untersuchungsbefunde, verbessert Diagnose und ermöglicht Früherkennung von Sequelae wie Netzhautablösung und Atrophie.",
+    transfer:"Leitlinien-evidenz mit internationaler Beteiligung, direkt auf deutsche Versorgung übertragbar"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "14.12.2026";
+const RADAR_STAND = "17.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#auge";
 const RADAR_EIGENES = 16;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-29", "2027-01-25", "2027-01-11", "2027-01-07"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-07", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-02-10", "2027-03-05"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "16.12.2026";
+const ZUL_STAND = "17.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
