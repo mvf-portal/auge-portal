@@ -1,5 +1,77 @@
 [
  {
+  "pmid": "43212178",
+  "journal": "J Optom",
+  "year": "2026",
+  "author": "Ojiabo SN et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.optom.2026.100638",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südafrikanische und nigerianische Studie; kleine Fallzahl, vorläufig; Evidenzbasis für deutsches Amblyopie-Management",
+  "title": "Dichoptische Therapie verbessert Visus und Stereoacuity bei junger Amblyopie stärker als Okklusionstherapie",
+  "sum": "Randomisierte, stratifizierte, einfach-verblindete Drei-Arm-Studie mit 38 jungen Erwachsenen (18–35 Jahre), anisometroper, strabismischer oder gemischter Amblyopie: Vergleich heimgestützte dichoptische Tetris-Therapie (rote-grüne Anaglyphenbrillen, 1 h/Tag, 5 Tage/Woche, 8 Wochen), klinikgestützte dichoptische Therapie, Okklusionstherapie (Augenklappe, 2 h/Tag).",
+  "result": "Beide dichoptischen Gruppen zeigten bei 8 Wochen signifikant größere Verbesserungen bei Fernvisus, Stereoacuity und Reduktion der interokulärer Suppression als Okklusionstherapie (p<0,01), mit anhaltenden Gewinnen bei 3-Monats-Follow-up. Große standardisierte Effekte für Visus (HBDT: g=−0,88; CBDT: g=−0,69 bei 8 Wochen). Stereoacuity: große Effekte (HBDT: g=−1.14; CBDT: g=−1,13). Kontrastsensitivität: kleine Effekte, signifikant nur bei CBDT vs. OT bei 3 Monaten.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43210235",
+  "journal": "Transl Vis Sci Technol",
+  "year": "2026",
+  "author": "Clark RA et al.",
+  "pubdate": "07.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1167/tvst.15.12.6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Myopie-Behandlungsstudie; für deutsche Praxis relevant: Achsenlänge nicht austauschbar mit Refraktion bei Progressionsbeurteilung",
+  "title": "Achsenlängen-Schwelle diskordant mit Refraktion bei Myopie-Progression",
+  "sum": "Registrierte Sekundäranalyse der randomisierten Myopia Treatment Study 1 (Atropin 0,01% vs. Placebo): 550 jährliche Augenintervalle von 279 Augen, 140 Kindern. Vergleich, ob Achsenlängen-Schwelle (>0,17 mm/Jahr) und zykloplegie Refraktions-Progression (≥0,25 D/Jahr) dasselbe Auge als stabil oder progredient klassifizieren.",
+  "result": "Durchschnittliche Kopplung reproduzierte Konversionsfaktor (1,99 D/mm), doch die zwei Klassifizierungen waren sich in 23,6% (95%-KI 19,6–27,6) uneinig. Sensitivität 72,4%, Spezifität 84,5%. 40% der Intervalle, die AL als ‚stabil' klassifizierte, progredient nach Refraktion. Verteilungen überlappten um 42,6%. Über 24 Monate: 35 Augen progredient durchschnittlich 0,72 D bei ordinärer Wachstumsrate der Achsenlänge.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43210230",
+  "journal": "Invest Ophthalmol Vis Sci",
+  "year": "2026",
+  "author": "Mokhashi N et al.",
+  "pubdate": "03.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1167/iovs.67.14.2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Retrospektive US-Daten, begrenzte Aussage zur deutschen Versorgung; Metformin FDA-approved, günstig und sicher",
+  "title": "Metformin reduziert Narbenbildung nach Netzhautablösungs-Operation",
+  "sum": "Retrospektive Kohortenstudie aus US-amerikanischer Privatpraxis-Datenbank: 57.264 Augen mit Rhegmatogener Netzhautablösung operiert (Januar 2015 bis August 2022); Vergleich von Patienten mit und ohne Metformin-Exposition.",
+  "result": "Proliferative Vitreoretinopathy (PVR) trat bei 11,5% (Metformin) vs. 11,2% (ohne Metformin) auf (p=0,45). Multivariable Regression zeigte: Metformin-Exposition assoziiert mit reduzierter PVR-Quote (adjustierte Odds Ratio 0,82, 95%-KI 0,72–0,93, p=0,003). Bei diabetischen Patienten: 11,5% vs. 14,0% PVR (p<0,001), aOR=0,82 (p=0,003).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43210220",
+  "journal": "Transl Vis Sci Technol",
+  "year": "2026",
+  "author": "Lam BL et al.",
+  "pubdate": "09.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1167/tvst.15.12.11",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "US-amerikanische Registerdaten; CST als Stratifizierungskriterium für klinische Studienplanung in Deutschland anwendbar",
+  "title": "Natürliche Progression von Retinitis Pigmentosa: Sehschärfe fällt 0,033 logMAR pro Jahr",
+  "sum": "Retrospektive Längsschnitt-Analyse von 74.703 RP-Patienten mit Sehschärfe-Daten und 11.141 mit zentraler Netzhautdicke (CST) über 12 Jahre aus AAO IRIS Registry (Qdata RP-Datensatz, abgerufen 31. Januar 2025).",
+  "result": "RP-Population insgesamt: Sehschärfe-Rückgang 0,033 logMAR pro Jahr. Augen mit dünnster CST (<195 μm): schlechteste Baseline-Sehschärfe (0,786 logMAR), schnellster Rückgang (0,067 logMAR/Jahr). Mit steigender Baseline-CST: beide, Baseline-Sehschärfe-Beeinträchtigung und jährlicher Rückgang, nahmen progressiv ab. Geschätzte Zeit bis 0,06 logMAR Sehschärfe-Verlust: 0,9 Jahre (CST <195 μm) bis 2,5 Jahre (CST >255 μm).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43210358",
   "journal": "J Ophthalmic Inflamm Infect",
   "year": "2026",

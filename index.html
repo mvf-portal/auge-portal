@@ -2413,78 +2413,48 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR AI", year:"2026", pmid:"43125639",
-    author:"Arens S et al.", pubdate:"02.12.2026",
-    added:"02.12.2026", doi:"10.2196/93240",
+    journal:"J Optom", year:"2026", pmid:"43212178",
+    author:"Ojiabo SN et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1016/j.optom.2026.100638",
     pubtype:["Journal Article"], errata:[],
-    title:"Deep Learning aus Biometrie-Bildern: Vorhersage der Sehschärfe vor und nach Kataraktoperation",
-    sum:"Retrospektive Machbarkeitsstudie an Freiburger Augenklinik mit 15.025 Augen zur Inferenz der aktuellen Sehschärfe und postoperativen Verbesserung aus Routine-Biometriebildern mittels drei Pretrained-Architekturen.",
-    result:"Für aktuelle Sehschärfe: Makro-AUC 0,814 (DINOv2), 0,809 (YOLO), 0,801 (CLIP) vs. 0,387 Majoritätsklassen-Baseline. Augen mit niedriger Sehschärfe (≤0,30 dezimal) identifiziert mit AUC 0,898–0,901. Postoperativer Gewinn: AUC 0,649–0,675. Referenzmodell mit nur numerischen Biometrie-Parametern schlechter (AUC 0,608; 0,550).",
-    transfer:"Deutschland, Klinikdaten; Machbarkeit belegt; externe Validierung auf Rohgerätedaten erforderlich."
+    title:"Dichoptische Therapie verbessert Visus und Stereoacuity bei junger Amblyopie stärker als Okklusionstherapie",
+    sum:"Randomisierte, stratifizierte, einfach-verblindete Drei-Arm-Studie mit 38 jungen Erwachsenen (18–35 Jahre), anisometroper, strabismischer oder gemischter Amblyopie: Vergleich heimgestützte dichoptische Tetris-Therapie (rote-grüne Anaglyphenbrillen, 1 h/Tag, 5 Tage/Woche, 8 Wochen), klinikgestützte dichoptische Therapie, Okklusionstherapie (Augenklappe, 2 h/Tag).",
+    result:"Beide dichoptischen Gruppen zeigten bei 8 Wochen signifikant größere Verbesserungen bei Fernvisus, Stereoacuity und Reduktion der interokulärer Suppression als Okklusionstherapie (p&lt;0,01), mit anhaltenden Gewinnen bei 3-Monats-Follow-up. Große standardisierte Effekte für Visus (HBDT: g=−0,88; CBDT: g=−0,69 bei 8 Wochen). Stereoacuity: große Effekte (HBDT: g=−1.14; CBDT: g=−1,13). Kontrastsensitivität: kleine Effekte, signifikant nur bei CBDT vs. OT bei 3 Monaten.",
+    transfer:"Südafrikanische und nigerianische Studie; kleine Fallzahl, vorläufig; Evidenzbasis für deutsches Amblyopie-Management"
   },
   {
-    journal:"Wellcome Open Res", year:"2026", pmid:"43200889",
-    author:"Arunga S et al.", pubdate:"28.11.2026",
-    added:"17.12.2026", doi:"10.12688/wellcomeopenres.26184.2",
+    journal:"Transl Vis Sci Technol", year:"2026", pmid:"43210220",
+    author:"Lam BL et al.", pubdate:"09.12.2026",
+    added:"18.12.2026", doi:"10.1167/tvst.15.12.11",
     pubtype:["Journal Article"], errata:[],
-    title:"Hornhautinfektionen in Uganda: Epidemiologie bleibt schwerwiegend",
-    sum:"Prospektive Studie von 369 Patienten mit Hornhautinfektionen an drei ugandischen Zentren (Nov. 2023–Juni 2025) mit Fokus auf diagnostische Verfahren, Präsentation und Ergebnisse.",
-    result:"Medianales Alter 45 Jahre, 60,7% männlich. Median Präsentation 17 Tage nach Symptombeginn; nur 4,9% präsentierten sich früh (≤3 Tage). Bei Präsentation 60,8% erblindete Augen. Gesamtdiagnostische Ausbeute 52,2%; Pilze 42,0% häufigste Erreger. Faktoren mit schlechterem Visus: Distanz zur Klinik (p&lt;0,001), traditionelle Augenmittel (p=0,048), verzögerte Präsentation (p&lt;0,001). Epidemiologie vergleichbar mit Daten vor sieben Jahren.",
-    transfer:"Uganda, drei tertiäre Zentren; ressourcenlimitiertes Setting; frühe Erkennung und Reduktion traditioneller Praktiken erforderlich."
+    title:"Natürliche Progression von Retinitis Pigmentosa: Sehschärfe fällt 0,033 logMAR pro Jahr",
+    sum:"Retrospektive Längsschnitt-Analyse von 74.703 RP-Patienten mit Sehschärfe-Daten und 11.141 mit zentraler Netzhautdicke (CST) über 12 Jahre aus AAO IRIS Registry (Qdata RP-Datensatz, abgerufen 31. Januar 2025).",
+    result:"RP-Population insgesamt: Sehschärfe-Rückgang 0,033 logMAR pro Jahr. Augen mit dünnster CST (&lt;195 μm): schlechteste Baseline-Sehschärfe (0,786 logMAR), schnellster Rückgang (0,067 logMAR/Jahr). Mit steigender Baseline-CST: beide, Baseline-Sehschärfe-Beeinträchtigung und jährlicher Rückgang, nahmen progressiv ab. Geschätzte Zeit bis 0,06 logMAR Sehschärfe-Verlust: 0,9 Jahre (CST &lt;195 μm) bis 2,5 Jahre (CST &gt;255 μm).",
+    transfer:"US-amerikanische Registerdaten; CST als Stratifizierungskriterium für klinische Studienplanung in Deutschland anwendbar"
   },
   {
-    journal:"Front Immunol", year:"2026", pmid:"43140989",
-    author:"La Rocca G et al.", pubdate:"20.11.2026",
-    added:"05.12.2026", doi:"10.3389/fimmu.2026.1998253",
-    pubtype:["Journal Article", "Multicenter Study", "Research Support, Non-U.S. Gov't"], errata:[],
-    title:"Sjögren-assoziierte Lungenbeteiligung: Phänotypen und Prognose",
-    sum:"Retrospektive multizentrische italienische Studie von 140 Sjögren-Patienten mit durch HRCT bestätigter Lungenbeteiligung; unüberwachte Clusteranalyse identifizierte zwei klinisch-serologische Phänotypen mit unterschiedlichen Lungenmorphologien und Verläufen.",
-    result:"Cluster 1 (n=67): ältere Diagnose, weniger B-Zell-Marker; Cluster 2 (n=66): Hypergammaglobulinämie 81,8% vs. 0%, triple anti-Ro/La 50,0% vs. 0%. Klinisch signifikante Lungenfunktionsverschlechterung (FVC-Abfall ≥10%) häufiger in Cluster 1 (49,1% vs. 26,9%, p=0,020). UIP-Muster selbständig mit Verschlechterung assoziiert (OR 6,29, 95%-KI 1,68–23,56).",
-    transfer:"Italien, 13 Kliniken; europäisches Versicherungssystem; Phänotypisierung ermöglicht bessere Risikostratifizierung."
+    journal:"Transl Vis Sci Technol", year:"2026", pmid:"43210235",
+    author:"Clark RA et al.", pubdate:"07.12.2026",
+    added:"18.12.2026", doi:"10.1167/tvst.15.12.6",
+    pubtype:["Journal Article"], errata:[],
+    title:"Achsenlängen-Schwelle diskordant mit Refraktion bei Myopie-Progression",
+    sum:"Registrierte Sekundäranalyse der randomisierten Myopia Treatment Study 1 (Atropin 0,01% vs. Placebo): 550 jährliche Augenintervalle von 279 Augen, 140 Kindern. Vergleich, ob Achsenlängen-Schwelle (&gt;0,17 mm/Jahr) und zykloplegie Refraktions-Progression (≥0,25 D/Jahr) dasselbe Auge als stabil oder progredient klassifizieren.",
+    result:"Durchschnittliche Kopplung reproduzierte Konversionsfaktor (1,99 D/mm), doch die zwei Klassifizierungen waren sich in 23,6% (95%-KI 19,6–27,6) uneinig. Sensitivität 72,4%, Spezifität 84,5%. 40% der Intervalle, die AL als ‚stabil' klassifizierte, progredient nach Refraktion. Verteilungen überlappten um 42,6%. Über 24 Monate: 35 Augen progredient durchschnittlich 0,72 D bei ordinärer Wachstumsrate der Achsenlänge.",
+    transfer:"Internationale Myopie-Behandlungsstudie; für deutsche Praxis relevant: Achsenlänge nicht austauschbar mit Refraktion bei Progressionsbeurteilung"
   },
   {
-    journal:"J Ophthalmic Inflamm Infect", year:"2026", pmid:"43210358",
-    author:"Goel P et al.", pubdate:"30.09.2026",
-    added:"18.12.2026", doi:"10.1186/s12348-026-00652-4",
+    journal:"Invest Ophthalmol Vis Sci", year:"2026", pmid:"43210230",
+    author:"Mokhashi N et al.", pubdate:"03.12.2026",
+    added:"18.12.2026", doi:"10.1167/iovs.67.14.2",
     pubtype:["Journal Article"], errata:[],
-    title:"Tofacitinib bei therapierefraktärer Uveitis anterior mit hoher Remissionsrate",
-    sum:"Retrospektive Beobachtungsstudie von 29 Patienten mit refraktärer Uveitis anterior, behandelt mit Tofacitinib 5 mg zweimal täglich über 12 Monate.",
-    result:"Remission (SUN-Grad 0 Vorderkammerzellen) erreicht 26 von 29 Patienten (89,7%) mit Mittelwert 4,5±1,6 Wochen. 73,1% setzten topische und orale Steroide nach 4 Wochen ab, 26,9% nach 6 Wochen. Remission ohne Rezidiv hielt bei 23/26 (88,4%) über 12 Monate. Mittlere BCVA verbesserte sich von 0,74 auf 0,37 logMAR (p&lt;0,001). Keine schwerwiegenden Nebenwirkungen.",
-    transfer:"Indien, tertiäre Klinik; hypothesenerzeugend; kontrollierte prospektive Studien erforderlich."
-  },
-  {
-    journal:"BMC Ophthalmol", year:"2026", pmid:"43206813",
-    author:"Itagaki K et al.", pubdate:"29.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12886-026-05374-8",
-    pubtype:["Journal Article"], errata:[],
-    title:"Formel für IOL-Position nach Kataraktoperation basierend auf AS-OCT-Geometrie",
-    sum:"Retrospektive Studie mit 254 Augen, die eine neue geometrie-basierte Formel entwickelte, um die postoperative IOL-Position aus AS-OCT-Parametern und Achsenlänge vorherzusagen.",
-    result:"In Trainingsmenge (n=29): RL/D=89,39%±0,66%; in Validierungsmenge (n=225): 89,50%±0,77%. Vorhergesagte IOL-Position 4,02±0,28 mm vs. tatsächlich 4,02±0,29 mm (mittlerer Vorhersagefehler 0,00±0,14 mm, mittlerer absoluter Fehler 0,11±0,09 mm). Reduziertes Modell nur mit θ-Winkel lieferte gleiche Genauigkeit.",
-    transfer:"Japan, Einzelzentrum; weitere Validierung in verschiedenen IOL-Modellen erforderlich."
-  },
-  {
-    journal:"BMC Ophthalmol", year:"2026", pmid:"43199917",
-    author:"Hannan SJ et al.", pubdate:"26.09.2026",
-    added:"16.12.2026", doi:"10.1186/s12886-026-05361-z",
-    pubtype:["Journal Article"], errata:[],
-    title:"Kataraktoperation im UK: Ergebnisse von NHS und privaten Zentren",
-    sum:"Vergleich von Patientenmerkmalen und Operationsergebnissen zwischen NHS-Patienten (2010 und 2025) und einer privaten Kataraktoperationskette (2023/24).",
-    result:"Bei 180.144 (2010 NOD), 550.519 (2025 NOD) und 4.969 privaten Augen lag der Visusabfall ≥0,3 logMAR bei 1,5% (2010 NOD), 0,46% (2025 NOD) und 0,26% (Privatsektor). Hintere Kapselruptur sank von 1,95% (2010) auf 0,69% (2025) in der NOD, betrug 0,18% im privaten Sektor. Die Ergebnisse verbesserten sich deutlich zwischen 2010 und 2025.",
-    transfer:"Großbritannien, NHS-Routinedaten; strukturelle Unterschiede zwischen Systemen, aber Verbesserungstrends übertragbar."
-  },
-  {
-    journal:"Hlife", year:"2026", pmid:"43195129",
-    author:"Liu W et al.", pubdate:"05.09.2026",
-    added:"16.12.2026", doi:"10.1016/j.hlife.2026.08.005",
-    pubtype:["Journal Article"], errata:[],
-    title:"BCAA-Mangel und Myopiefortschreiten bei Jugendlichen durch Sklera-Umbau",
-    sum:"Prospektive schulische Kohorte mit 186 Jugendlichen identifizierte Blutmetaboliten, die mit Myopiefortschreiten verbunden sind, und testete BCAA-Supplementation in Meerschweinchen-Modellen.",
-    result:"Ein 22-Metabolit-Panel erzielte AUROC von 0,82 (Training) und 0,86 (interne Validierung). L-Leucyl-L-Alanin zeigte stärksten Schutzeffekt (OR=0,15, 95%-KI 0,04–0,40). BCAAs bremsten Achsenverlängerung und bewahrten Skleradicke in Form-Deprivations-Myopie-Meerschweinchen.",
-    transfer:"China, prospektive Schulkohorte; Mechanismus und Risikostratifizierung benötigen externe Validierung vor Klinik."
+    title:"Metformin reduziert Narbenbildung nach Netzhautablösungs-Operation",
+    sum:"Retrospektive Kohortenstudie aus US-amerikanischer Privatpraxis-Datenbank: 57.264 Augen mit Rhegmatogener Netzhautablösung operiert (Januar 2015 bis August 2022); Vergleich von Patienten mit und ohne Metformin-Exposition.",
+    result:"Proliferative Vitreoretinopathy (PVR) trat bei 11,5% (Metformin) vs. 11,2% (ohne Metformin) auf (p=0,45). Multivariable Regression zeigte: Metformin-Exposition assoziiert mit reduzierter PVR-Quote (adjustierte Odds Ratio 0,82, 95%-KI 0,72–0,93, p=0,003). Bei diabetischen Patienten: 11,5% vs. 14,0% PVR (p&lt;0,001), aOR=0,82 (p=0,003).",
+    transfer:"Retrospektive US-Daten, begrenzte Aussage zur deutschen Versorgung; Metformin FDA-approved, günstig und sicher"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2509,7 +2479,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"Podcast von Retina plus: Lasertherapie bei Netzhauterkrankungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/podcast-von-retina-plus-lasertherapie-bei-netzhauterkrankungen/"},
   {titel:"Patientensymposium zu AMD in Berlin: PRO RETINA beim DOG-Kongress", datum:"2026-09-10", url:"https://www.monitor-versorgungsforschung.de/news/patientensymposium-zu-amd-in-berlin-pro-retina-beim-dog-kongress/"},
