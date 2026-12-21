@@ -1,33 +1,46 @@
 {
  "hub": "Knowledge-Hub Augenheilkunde",
  "domain": "auge.m-vf.de",
- "datum": "2026-12-18",
+ "datum": "2026-12-21",
  "stand": "terminiert",
- "titel": "MVF Augenheilkunde-Newsletter 18.12.2026",
- "betreff": "Neueste Studien - Augenheilkunde – 18. Dezember 2026",
- "anzahl": 6,
+ "titel": "MVF Augenheilkunde-Newsletter 21.12.2026",
+ "betreff": "Neueste Studien - Augenheilkunde – 19. Dezember 2026 bis 21. Dezember 2026",
+ "anzahl": 18,
  "pmids": [
-  "43204495",
-  "43202781",
-  "43202780",
-  "43201565",
-  "43199913",
-  "43161759"
+  "43217510",
+  "43217470",
+  "43216476",
+  "43216003",
+  "43215977",
+  "43214888",
+  "43212178",
+  "43210235",
+  "43210230",
+  "43210220",
+  "43210176",
+  "43210358",
+  "43206813",
+  "43200889",
+  "43199917",
+  "43195129",
+  "43140989",
+  "43125639"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100688",
- "termin_utc": "2026-12-18T09:00:00+00:00",
- "empfaenger": 2,
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100738",
+ "termin_utc": "2026-12-21T09:00:00+00:00",
+ "empfaenger": 3,
  "listengroesse": 5844,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 53,
-  "pool": 54,
+  "bekannt": 52,
+  "pool": 53,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
-  "news": "51979780112eca4d"
+  "news": "51979780112eca4d",
+  "zulassungen": "a801b580c4c2fbb0"
  }
 }
