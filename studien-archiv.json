@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43222105",
+  "journal": "Ophthalmol Ther",
+  "year": "2026",
+  "author": "Chung DH et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1007/s40123-026-01554-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Korea, vergleichbare Versicherungsstrukturen; Tarife unterscheiden sich von Deutschland deutlich.",
+  "title": "Anti-VEGF versus Vitrektomie bei PDR-Blutung: Bevacizumab kostensparend, aber mit Sehschärfe-Kompromiss",
+  "sum": "Markov-Modell zur Kosteneffektivität intravitrealer Anti-VEGF-Therapie (Bevacizumab, Ranibizumab, Aflibercept) versus Pars-plana-Vitrektomie bei Glaskörperblutung durch proliferative diabetische Retinopathie im koreanischen Gesundheitssystem über 6 Jahre.",
+  "result": "Diskontierte 6-Jahres-Kosten: Vitrektomie 7.527 USD versus Bevacizumab 5.188 USD, Ranibizumab 8.292 USD, Aflibercept 9.740 USD. Quality-adjusted life years (QALYs): 3,453 (Vitrektomie) versus 3,434 (Bevacizumab). Bevacizumab sparte 2.339 USD pro Patient bei Verlust von 0,019 QALYs (120.570 USD pro QALY eingesparter). Ranibizumab und Aflibercept waren von Vitrektomie dominiert.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222104",
+  "journal": "Ophthalmol Ther",
+  "year": "2026",
+  "author": "Wang LH et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1007/s40123-026-01563-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Daten aus tertärem Referenzzentrum, begrenzte externe Validität.",
+  "title": "Adalimumab nach Methotrexat-Versagen bei Sarkoid-Uveitis: Keine signifikante Reduktion der Therapiefailure-Rate",
+  "sum": "Retrospektive Vergleichsstudie mit 60 Patienten mit Sarkoid-Uveitis, die trotz Methotrexat und oralen Kortikosteroiden keine Remission erreichten: 28 erhielten Adalimumab zusätzlich, 32 setzen MTX fort. Primärer Endpunkt war Therapieversagen in oder nach Woche 16.",
+  "result": "Mediane behandlungsversagensfreie Überlebenszeit: 28,7 Wochen (ADA+) versus 27,9 Wochen (ADA-) mit Hazard Ratio 0,953 (95% CI 0,551–1,647; p = 0,863). Keine signifikanten Unterschiede bei Kortikosteroid-Dosisreduktion (p = 0,495). Keine signifikanten Unterschiede in ursachenspezifischen Versagensrate nach Entzündungstyp.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222103",
+  "journal": "Ophthalmol Ther",
+  "year": "2026",
+  "author": "Uzundede T et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1007/s40123-026-01556-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkisches Versorgungssystem, 58 Zentren; Ergebnisse strukturell und funktionell vergleichbar.",
+  "title": "Faricimab bei neovaskulärer AMD: Visuserbesserung um 0,19 logMAR nach 12 Monaten",
+  "sum": "Real-World-Studie mit 424 Augen, die eine Faricimab-Therapie bei neovaskulärer AMD erhielten, mit Verfolgung der Sehschärfe, zentralen Netzhautdicke und OCT-Biomarkern über 12 Monate.",
+  "result": "Best-Corrected Visual Acuity (BCVA) verbesserte sich in treatment-naiven Augen von 0,46 ± 0,34 auf 0,27 ± 0,22 logMAR (p < 0,001) und in vorbehandelten von 0,37 ± 0,27 auf 0,33 ± 0,26 logMAR. Zentrale Netzhautdicke sank von 454,04 ± 165,72 auf 273,08 ± 83,78 µm (p < 0,001). Verbesserungen waren bereits am Tag 15 messbar. Intraretinale und subretinale Flüssigkeit reduzierten sich signifikant; vier retinale Pigmentepithel-Risse traten auf, keine Endophthalmitis.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219068",
+  "journal": "Curr Eye Res",
+  "year": "2026",
+  "author": "Morgan S et al.",
+  "pubdate": "20.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1080/02713683.2026.2766049",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten; Versorgungsrelevanz für Deutschland: frühe Steroid-Reduktion kann Steroid-Response senken.",
+  "title": "DMEK bei Fuchs-Dystrophie: Steroid-induzierter Augendruckanstieg in 17,4%, Glaukom in 5,1%",
+  "sum": "Retrospektive single-center Fallserie mit 98 Augen ohne vorbestehendes Glaukom, die DMEK für Fuchs-Endothel-Dystrophie erhielten; Verfolgung des Augeninnendrucks über Median 42 Monate zur Bestimmung der Steroid-Response-Häufigkeit und postoperativen Glaukom-Entwicklung.",
+  "result": "Steroid-Response (IOP ≥22 mmHg oder Anstieg ≥5 mmHg) in 17,4% (17/98); 88,2% erhielten Dexamethason 0,1%, 11,8% Loteprednol. Meiste Reaktionen traten innerhalb 6–9 Monate auf und plateuerten nach 18–24 Monaten. Postoperatives Glaukom entwickelte sich in 5,1% (5/98); sechs Patienten benötigten fortlaufende topische Antiglaukom-Medikation, keiner benötigte Glaukom-Operation.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43192415",
+  "journal": "J Craniomaxillofac Surg",
+  "year": "2026",
+  "author": "Ketschau J et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.jcms.2026.109994",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland; technische Analyse deutscher Klinikdaten, aber begrenzte klinische Aussagekraft für Sehschärfe.",
+  "title": "CT-Morphometrie bei Orbitabodenfraktur: Displacement vorhersagbar für postoperative Blickparese, nicht für Sehschärfe",
+  "sum": "Retrospektive single-center Studie mit 200 Patienten, die Orbitabodenfrakturen erhielten: CT-basierte Messungen (medio-lateral und antero-posterior Frakturbreite, geschätzte Frakturfläche, kaudale Verschiebung) wurden mit postoperativer Augenmotilität, Sehschärfe und Augeninnendruck korreliert; orthoptische Bewertung am ersten postoperativen Tag.",
+  "result": "Präoperative Motilitätseinschränkung assoziiert mit medio-lateral-Breite und geschätzter Frakturfläche (beide q = 0,017). Kaudale Verschiebung assoziiert mit POD-1-Motilitätseinschränkung (q = 0,004; adjusted OR 1,25/mm, 95% CI 1,10–1,43), persistent auch ohne präoperative Einschränkung (n=181; OR 1,30, 95% CI 1,12–1,50). Modell-Diskriminationsfähigkeit begrenzt (optimism-korrigierte AUC 0,656). Verschiebung inverse Korrelation mit präoperativem ipsilateralem Augeninnendruck (ρ = −0,260), aber bilaterale Assoziationen ohne klaren Interokularunterschied sprechen gegen lokalen Mechanismus. Sehschärfe nicht assoziiert mit Fraktur-Morphometrie.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43217510",
   "journal": "Clin Ophthalmol",
   "year": "2026",
