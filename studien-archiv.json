@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43237987",
+  "journal": "Diseases",
+  "year": "2026",
+  "author": "Ngubane SN et al.",
+  "pubdate": "19.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/diseases14120496",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südafrika: Versorgungsmodell Task-Sharing übertragbar auf deutsche ländliche Mangelbereiche",
+  "title": "Task-Sharing bei Kataraktchirurgie verbessert ländliche Versorgung",
+  "sum": "Retrospektive Analyse von 348 klinischen Patientendatensätzen in einem Sight-Saver-Zentrum im ländlichen Südafrika; Fokus: Auswirkungen von Ressourcenmangel und Aufgabenverteilung auf Operationsergebnisse und Zugang zu Kataraktchirurgie.",
+  "result": "99,4% der operierten Augen stammten von Afrikanern, überwiegend weiblich, verheiratet und arbeitslos. 89,4% Überweisungen aus Distriktkrankenhäusern. Optometristen waren bei klinischen Entscheidungen (p<0,001) und technischen Prozessen (p<0,001) pivotal. Gute Sehvorgaben waren signifikant (p=0,037); leichte Refraktionsfehler traten bei 48%, intraokulare Linsenlockerung bei 0,6% auf.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43237496",
+  "journal": "J Glaucoma",
+  "year": "2026",
+  "author": "DeWitt S et al.",
+  "pubdate": "02.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/IJG.0000000000002823",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Vergleichbarkeit von MIGS-Ergebnissen und Messwiederholungen unabhängig vom System",
+  "title": "MIGS-Verfahren reduzieren Augeninnendruck ähnlich bei Kataraktoperation",
+  "sum": "Retrospektive Vergleichsstudie von 325 Augen (78 iStent, 116 iStent Inject, 131 OMNI) mit Kataraktoperation über 24 Monate; Endpunkte: Augeninnendruck (IOP), Medikamentenreduktion, DROP-Score und Kaplan-Meier-Überleben.",
+  "result": "Alle drei MIGS-Plattformen reduzierten IOP und Medikamentenanzahl signifikant von Baseline bis 24 Monate. Postoperative IOP-, Medikamenten- und DROP-Score-Reduktionen waren ähnlich über alle Geräte (keine ANOVA-Unterschiede). Flächenunter-der-Kurve-Analyse deutete auf niedrigere kumulative Last mit OMNI hin; post-hoc-Tests zeigten niedrigere AUCs für Medikamente und DROP-Score im Vergleich zu iStent und iStent Inject (p<0,05).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236426",
+  "journal": "Clin Ophthalmol",
+  "year": "2026",
+  "author": "Quanchareonsap W et al.",
+  "pubdate": "18.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2147/OPTH.S647889",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Thailand, aber Kataraktoperations-Nebenwirkung und postoperative Nachsorge unabhängig vom System",
+  "title": "Symptomatische Meibom-Dysfunktion tritt nach Kataraktoperation auf",
+  "sum": "Prospektive Studie bei 77 Patienten nach unkomplizierter Kataraktoperation mit Assessments vor Operation und 1 und 3 Monate postoperativ; Endpunkt: 1-Monats-Inzidenz symptomatischer Meibom-Dysfunktion (MGD) definiert als objektive MGD-Befunde plus modifizierter OSDI >12.",
+  "result": "1-Monats-Inzidenz symptomatischer MGD: 9,23% (6 von 65 auswertbaren Patienten; 95%-KI 3,46–19,02%). Meibom-Qualität und -Ausdrückbarkeit blieben unverändert. MGD-Stadium war bei 3 Monaten schlechter als bei Baseline (p=0,024). Höherer Baseline-OSDI war mit symptomatischer MGD 1 Monat postoperativ assoziiert (p=0,013).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236219",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Yuan F et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fendo.2026.2007619",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China, aber therapierefraktäres Makulaödem und Faricimab-Effektivität unabhängig vom System",
+  "title": "Faricimab wirksam bei Anti-VEGF-resistentem Makulaödem",
+  "sum": "Retrospektive Kohortenstudie bei 62 Augen (32 DME, 22 nAMD, 8 BRVO) mit therapierefraktärem Makulaödem trotz mindestens drei Anti-VEGF-Injektionen; dreimalige monatliche Faricimab-Injektionen (6 mg) mit Bestvisus und zentraler Subfield-Dicke als Endpunkte.",
+  "result": "Nach 3 Monaten Faricimab: mittlere Bestvisus verbesserte sich von 0,67±0,16 logMAR auf 0,51±0,15 logMAR (p<0,001); zentrale Subfield-Dicke sank von 402,2±84,1 μm auf 268,9±45,2 μm (p<0,001). Signifikante Verbesserungen in DME- und nAMD-Subgruppen. Baseline-CST korrelierte stark mit CST-Reduktion (r=0,847, p<0,001).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43121560",
+  "journal": "Hum Mutat",
+  "year": "2026",
+  "author": "Quinodoz M et al.",
+  "pubdate": "30.11.2026",
+  "added": "02.12.2026",
+  "doi": "10.1155/humu/9446739",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Europa-Multi-Center-Studie mit international vergleichbarem Versorgungsauftrag, diagnostischer Standard übertragbar",
+  "title": "Opsin-Miner verbessert genetische Diagnose der Rotgrün-Farbenblindheit",
+  "sum": "Ein Bioinformatik-Tool (Opsin-Miner) wurde entwickelt, um pathogene Varianten im OPN1LW/OPN1MW-Gencluster aus Kurzlese-Sequenzierdaten zu identifizieren und die Diagnose von Blaukegelmonochromasie und anderen Rotgrün-Farbsehstörungen zu ermöglichen.",
+  "result": "Opsin-Miner zeigte 96,9% Konkordanz mit orthogonalen Methoden bei Validierung mit 26 bekannten Genotypen. Anwendung auf 115 Sequenzierdatensätze identifizierte 30 Patienten mit wahrscheinlich pathogenen OPN1LW/OPN1MW-Genotypen und 85 mit möglicherweise krankheitsverursachenden Genotypen. Validierung auf Target-, Exom- und Genomsequenzierung möglich.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43230235",
   "journal": "Clin Ophthalmol",
   "year": "2026",
