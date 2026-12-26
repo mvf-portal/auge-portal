@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43240729",
+  "journal": "Photodiagnosis Photodyn Ther",
+  "year": "2026",
+  "author": "Liao Y et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.pdpdt.2026.105772",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Conbercept in Deutschland nicht im EBM reguliert",
+  "title": "Subretinale Conbercept-Injektion bei therapieresistenter neovaskulärer AMD wirksam",
+  "sum": "China: Observative Fallserie zu subretinaler Conbercept-Injektion (Anti-VEGF) bei therapieresistenter nAMD mit OCTA-Analyse und Prognosefaktoren.",
+  "result": "Bei 54 Augen (Nachbeobachtung bis 6 Monate): Visus verbesserte sich von 1,197±0,438 auf 0,731±0,308 logMAR; zentrale Netzhautdicke sank von 369±106 auf 302±98 μm (beide p<0,001). Stabiles Ansprechen bei 42,6%, Nichtansprechen bei 57,4%. Höhere baseline VDI-DVC unabhängig assoziiert mit niedrigerem Risiko für Nichtansprechen (OR=0,137, 95%CI 0,033–0,356).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43237498",
+  "journal": "J Glaucoma",
+  "year": "2026",
+  "author": "Galus TA et al.",
+  "pubdate": "01.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/IJG.0000000000002818",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, europäisches System; neue Prävalenz-Daten höher als bisherige Schätzungen",
+  "title": "Glaukom-Prävalenz in Polen 2026 bei 2,9%, Anstieg bis 2060 auf 4,0–4,2%",
+  "sum": "Polen: Nationale Glaukom-Prävalenz-Schätzung für 2026 anhand von Alters- und Geschlechtsdaten des European Eye Epidemiology Consortium kombiniert mit polnischen Demografiemodulen.",
+  "result": "2026: 614.000 Glaukomfälle in Polen (2,9% bei Alter ≥40 Jahre). Projektion für 2060: 788.000 Fälle (4,0–4,2% bei verschiedenen demografischen Szenarien). Räumlich ungleiche Verteilung; Städte haben absolute höchste Fallzahl, aber nicht die höchste relative Last.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43237333",
+  "journal": "Retina",
+  "year": "2026",
+  "author": "Lakhani M et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/IAE.0000000000005095",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, vergleichbares öffentliches Gesundheitssystem; Monitoring für schnelle Blutzucker-Senkung empfohlen",
+  "title": "GLP-1-Agonisten und SGLT2-Hemmer ändern Anti-VEGF-Injektionen nicht",
+  "sum": "Ontario-Kohortenstudie bei Diabetikern mit neovaskulärer AMD unter bereits bestehender Anti-VEGF-Therapie: Vergleich von GLP-1-RA-Nutzern (n=358), SGLT2-Hemmer-Nutzern (n=358) und Kontrollen über 3–4 Jahre.",
+  "result": "Mittlere jährliche Injektionsfrequenz bei GLP-1-RA: 3,63±2,3; SGLT2-Inhibitor: 3,46±2,8; Kontrollen: 3,74±2,1 (p>0,05). Keine signifikanten Unterschiede trotz Besorgnis um GLP-1-assoziierte Retinopathie-Progression.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43236761",
+  "journal": "Clin Ophthalmol",
+  "year": "2026",
+  "author": "Shao Q et al.",
+  "pubdate": "19.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2147/OPTH.S655774",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; hohe statistische Übereinstimmung rechtfertigt nicht volle Austauschbarkeit bei Einzelaugen",
+  "title": "Hornhautkrümmungs-Messungen: Drei Geräte zeigen hohe Übereinstimmung mit Vorsicht bei Einzelaugen",
+  "sum": "Comparative Studie bei 32 Kataraktpatienten: Hornhautkrümmung (K1, K2, Astigmatismus) gemessen mit OPD-Scan III, IOLMaster 700 und Intalight-Biometer.",
+  "result": "Keine signifikanten Unterschiede in K1/K2 (K1 p=0,123, K2 p=0,052). ICC-Werte hoch (K1: 0,975–0,988, K2: 0,991–0,995). 78,1–96,9% individueller Unterschiede innerhalb ±0,50 D, aber 95%-Limits in 8 von 9 Vergleichen >±0,50 D; vier Vergleiche zeigen 95%-KI komplett außerhalb ±0,50 D.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43210168",
+  "journal": "Invest Ophthalmol Vis Sci",
+  "year": "2026",
+  "author": "Merle DA et al.",
+  "pubdate": "09.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1167/iovs.67.14.19",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Forschung; Grundlagen für personalisierte AMD-Therapie noch nicht in Versorgung",
+  "title": "KI-gestützte Fusion von Omics und Netzhautbildern zur AMD-Stratifizierung",
+  "sum": "Narrativer Review zur Anwendung von Multi-Omics und Künstlicher Intelligenz für Integration heterogener Datenmodalitäten (Bildgebung, klinische, molekulare Daten) bei AMD.",
+  "result": "Aktuelle Chancen für KI-basierte Fusion liegen in verbesserter Risiko-Prognose, Patienten-Stratifizierung und mechanistischen Erkenntnissen. Heterogenität und Größenmissverhältnisse der Omics-Daten stellen jedoch Herausforderungen dar; keine therapeutischen Innovationen für frühe/intermediäre Formen etabliert.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43237987",
   "journal": "Diseases",
   "year": "2026",
