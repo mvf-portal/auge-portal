@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43242425",
+  "journal": "Acta Ophthalmol",
+  "year": "2026",
+  "author": "Barsom L et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1111/aos.70292",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbares System; Real-World-Daten zur Strukturveränderung unter Standardtherapie.",
+  "title": "Anti-VEGF-Therapie bei AMD: Choroidale Verdünnung prognostisch relevant",
+  "sum": "1369 Augen mit behandlungsnaiver neovaskularärer AMD unter Anti-VEGF-Therapie an schwedischer Universitätsklinik; subfoveale Choroidaldicke gemessen zu Baseline, 3 und 12 Monaten.",
+  "result": "Choroidale Dicke nahm um 19,7 μm bei 3 Monaten (95% CI 17,8–21,6) und 30,7 μm bei 12 Monaten ab (p<0,001). Höheres Alter, männliches Geschlecht und klassischer MNV assoziiert mit dünnerer Choroida. Pro Injektion sank die Dicke um 1,4 μm (95% CI –2,3 bis –0,6; p<0,001).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241948",
+  "journal": "BMJ Open Ophthalmol",
+  "year": "2026",
+  "author": "Daruich A et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/bmjophth-2026-003174",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kleine Kohorte, europäisches Zentrum; relevante Langzeitdaten zu Verträglichkeit und Sicherheit.",
+  "title": "Gentherapie RPE65: Sehschärfe-Verbesserung hält nach 3 Jahren an",
+  "sum": "Sechs Kinder mit RPE65-Mutation erhielten Gentherapie per Subretinalinjektion; Sehschärfe und Lesefähigkeit wurden über 36 Monate verfolgt.",
+  "result": "BCVA verbesserte sich von 1,0±0,8 logMAR baseline auf 0,5±0,3 logMAR nach 36 Monaten (Gewinn 0,5 logMAR; p=0,0024) und blieb stabil zwischen Monat 12 und 36. Chorioretinale Atrophie am Injektionsort wuchs, blieb aber funktional stabil.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239410",
+  "journal": "Vision (Basel)",
+  "year": "2026",
+  "author": "Sieja K et al.",
+  "pubdate": "15.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/vision10050112",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, teilweise aus Ländern mit ähnlicher Versorgung; Adhärenzprobleme sind universell relevant.",
+  "title": "Orthokeratologie zur Myopia-Kontrolle: Wirksamkeit über 2 Jahre, aber Adhärenzprobleme",
+  "sum": "Scoping Review über 75 Quellen zu Ortho-K bei Kindern; Schwerpunkt auf klinische Wirksamkeit, Sicherheit und Therapiekontinuität.",
+  "result": "Stärkste Evidenz für Reduktion der axialen Längenzunahme in den ersten 2 Jahren. Langzeitstudien deuten auf Akkumulationseffekt über mehrere Jahre. Nebenwirkungen meist mild und reversibel; mikrobielle Keratitis selten aber schwerwiegend. Therapieunterbrechungen beeinflussen axiale Längenzunahme; Adhärenz sinkt im Zeitverlauf.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43214151",
+  "journal": "J Med Educ Curric Dev",
+  "year": "2026",
+  "author": "Dormegny L et al.",
+  "pubdate": "16.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1177/23821205261516618",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "26 europäische Länder, direkter Bezug zu deutscher Selbstverwaltung und Ärztekammern.",
+  "title": "Augenheilkunde Europa: Zertifizierungssysteme fragmentiert, Qualität vor Compliance gefordert",
+  "sum": "EBO-Survey unter 131 ophthalmologischen Führungskräften aus 26 europäischen Ländern (Juni 2024–Juni 2025); Wahrnehmung von CME/CPD-Systemen, deren Implementierung und Effektivität.",
+  "result": "Strukturierte CPD-Systeme in 14 Ländern, absent in 10, gemischt in restlichen. Wo vorhanden: 93% verpflichtend, 100% kreditbasiert. Konferenzen bevorzugt (64% befürworteten Multimodalität). Trotz Verpflichtung: viele Teilnehmer sehen Systeme als ineffektiv oder kontraproduktiv. Kernprobleme: Misalignment regulatorisch-klinisch, Bürokratie, Compliance statt Qualität. Konsens zu Re-Zertifizierung, aber kein Konsens praktische vs. Softskills.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43176096",
+  "journal": "Int J Mol Sci",
+  "year": "2026",
+  "author": "Skorczyk-Werner A et al.",
+  "pubdate": "25.11.2026",
+  "added": "12.12.2026",
+  "doi": "10.3390/ijms272310654",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, europäischer Kontext; NGS-gestützte Diagnostik erweitert genetisches Verständnis lokal.",
+  "title": "Seltene Gene bei autosomaler Optikus-Atrophie: Polen – erstmals ACO2 und AFG3L2 identifiziert",
+  "sum": "57 unabhängige Familien mit ADOA oder ADOA-plus mittels NGS-gestützter Genelpanels für Optikus-Atrophie oder hereditäre Netzhautdystrophie sequenziert; Fokus auf OPA1-Varianten und seltene Varianten in ACO2, AFG3L2, SSBP1, WFS1.",
+  "result": "OPA1-Varianten in 45 Familien dominant. 12 Familien mit Varianten in ACO2 (4 kausal, 1 Kandidat), AFG3L2 (4 kausal, 1 Kandidat), SSBP1 und WFS1. Sechs Varianten neu, zwei als Kandidaten mit unklarer Signifikanz. ACO2 und AFG3L2 zum ersten Mal in polnischen Patienten gemeldet; beide sind häufigste Non-OPA1-Ursachen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43240729",
   "journal": "Photodiagnosis Photodyn Ther",
   "year": "2026",
