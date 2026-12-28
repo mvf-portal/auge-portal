@@ -20,6 +20,25 @@
   "aufgenommen": "2026-12-28"
  },
  {
+  "pmid": "43243323",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Thein AS et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-126856",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Dänemark (Kopenhagener Universitätsklinik), europäisches Versicherungssystem, vergleichbar mit Deutschland",
+  "title": "Semaglutid als Neuroprotektivum beim Offenwinkelglaukom – Studienprotokoll ABSALON",
+  "sum": "Randomisierte, doppelblinde Studie zur Frage, ob orales Semaglutid die innere Netzhautfunktion bei Patienten mit primärem Offenwinkelglaukom unter IOP-senkender Therapie verbessert.",
+  "result": "Laufende Studie mit geplanter Endsumme von 126 Patienten (63 pro Gruppe). Primärer Endpunkt: Änderung der photopic negative response (PhNR)-Amplitude im Elektroretinogramm von Baseline bis Monat 6. Sekundäre Endpunkte: PhNR in Monat 3, Kontrastempfindlichkeit, Lebensqualität, Sicherheit. Dies wäre der erste RCT für einen neuroprotektiven Wirkstoff beim Glaukom jenseits der IOP-Reduktion.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43243283",
   "journal": "BMJ Open",
   "year": "2026",

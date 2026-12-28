@@ -2426,7 +2426,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "28. Dez. 2026, 05:27 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2460,6 +2460,16 @@ const STUDIES = [
     transfer:"Schweiz/Belgien/Österreich, europäische Versorgungssysteme, Grundlagenevidenz zu Gefäßmechanismen"
   },
   {
+    journal:"Vision (Basel)", year:"2026", pmid:"43239401",
+    author:"Bezatis A et al.", pubdate:"30.11.2026",
+    added:"24.12.2026", doi:"10.3390/vision10050103",
+    pubtype:["Journal Article"], errata:[],
+    title:"Diabetische Patienten: Kataraktoperation erhöht Makulaödem-Risiko um 56-fach bei Vorgeschichte",
+    sum:"Prospektive Kohortenstudie von 189 diabetischen Patienten ohne präoperatives Makulaödem nach ungekomplizierter Phakoemulsifikation mit 6-Monats-Nachsorge zur Häufigkeit und Risikofaktoren für pseudophakisches CME.",
+    result:"pCME trat in 18/189 Augen (9,5 %; 95%-KI 6,1–14,6 %) auf. Risikofaktoren (multivariat): längere Diabetesdauer (17,3 vs. 12,1 Jahre; p=0,017), höheres HbA1c (7,9 vs. 6,0 %; p=0,003), Vorgeschichte behandeltem DMÖ (OR 56,4; 95%-KI 15,6–203,0; p&lt;0,001). pCME-Inzidenz stieg mit Retinopathie-Schweregrad von 3,4 % (kein DR) auf 66,7 % (proliferativ); OR pro Schweregrad 1,82 (95%-KI 1,21–2,75; p=0,002).",
+    transfer:"Griechenland, vergleichbare Chirurgie- und Nachsorgestandards, identifiziert Hochrisikogruppe"
+  },
+  {
     journal:"Clin Exp Rheumatol", year:"2026", pmid:"43202436",
     author:"Dahl MLN et al.", pubdate:"14.12.2026",
     added:"17.12.2026", doi:"10.55563/clinexprheumatol/basgi8",
@@ -2470,29 +2480,29 @@ const STUDIES = [
     transfer:"Dänemark, prospektive Kohortendaten, vergleichbar deutsches Blutspendersystem"
   },
   {
-    journal:"Vision (Basel)", year:"2026", pmid:"43239401",
-    author:"Bezatis A et al.", pubdate:"30.11.2026",
-    added:"24.12.2026", doi:"10.3390/vision10050103",
-    pubtype:["Journal Article"], errata:[],
-    title:"Diabetische Patienten: Kataraktoperation erhöht Makulaödem-Risiko um 56-fach bei Vorgeschichte",
-    sum:"Prospektive Kohortenstudie von 189 diabetischen Patienten ohne präoperatives Makulaödem nach ungekomplizierter Phakoemulsifikation mit 6-Monats-Nachsorge zur Häufigkeit und Risikofaktoren für pseudophakisches CME.",
-    result:"pCME trat in 18/189 Augen (9,5 %; 95%-KI 6,1–14,6 %) auf. Risikofaktoren (multivariat): längere Diabetesdauer (17,3 vs. 12,1 Jahre; p=0,017), höheres HbA1c (7,9 vs. 6,0 %; p=0,003), Vorgeschichte behandeltem DMÖ (OR 56,4; 95%-KI 15,6–203,0; p&lt;0,001). pCME-Inzidenz stieg mit Retinopathie-Schweregrad von 3,4 % (kein DR) auf 66,7 % (proliferativ); OR pro Schweregrad 1,82 (95%-KI 1,21–2,75; p=0,002).",
-    transfer:"Griechenland, vergleichbare Chirurgie- und Nachsorgestandards, identifiziert Hochrisikogruppe"
+    journal:"BMJ Open", year:"2026", pmid:"43243323",
+    author:"Thein AS et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-126856",
+    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
+    title:"Semaglutid als Neuroprotektivum beim Offenwinkelglaukom – Studienprotokoll ABSALON",
+    sum:"Randomisierte, doppelblinde Studie zur Frage, ob orales Semaglutid die innere Netzhautfunktion bei Patienten mit primärem Offenwinkelglaukom unter IOP-senkender Therapie verbessert.",
+    result:"Laufende Studie mit geplanter Endsumme von 126 Patienten (63 pro Gruppe). Primärer Endpunkt: Änderung der photopic negative response (PhNR)-Amplitude im Elektroretinogramm von Baseline bis Monat 6. Sekundäre Endpunkte: PhNR in Monat 3, Kontrastempfindlichkeit, Lebensqualität, Sicherheit. Dies wäre der erste RCT für einen neuroprotektiven Wirkstoff beim Glaukom jenseits der IOP-Reduktion.",
+    transfer:"Dänemark (Kopenhagener Universitätsklinik), europäisches Versicherungssystem, vergleichbar mit Deutschland"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "24.12.2026";
+const RADAR_STAND = "28.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#auge";
 const RADAR_EIGENES = 16;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07", "2027-01-29", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-09"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "27.12.2026";
+const ZUL_STAND = "28.12.2026";
 const ZUL_EIGENE = 6;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 3;
