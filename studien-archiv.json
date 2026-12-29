@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43250035",
+  "journal": "J Eval Clin Pract",
+  "year": "2027",
+  "author": "Sangilbayeva Z et al.",
+  "pubdate": "Feb. 2027",
+  "added": "28.12.2026",
+  "doi": "10.1111/jep.70829",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kasachstan, non-profit Augenklinik; linguistisch und kulturell tailorte Interventionen identifizierbar",
+  "title": "Glaukomtherapie-Adhärenz in Kasachstan: Sprach- und Kulturfaktoren beeinflussen Behandlungstreue",
+  "sum": "Querschnittsstudie mit 110 Glaukompatient*innen in Kasachstan, die das Glaucoma Treatment Compliance Assessment Tool (GTCAT) ins Kasachische und Russische adaptierte und psychologische sowie verhaltensbedingte Faktoren der Therapieadhärenz mittels Health Belief Model untersuchte.",
+  "result": "Kasachischsprachige Teilnehmende berichteten signifikant höhere Barrieren (adjustierte β=0,499, p=0,001), höhere Anfälligkeit (adjustierte β=0,372, p=0,004) und niedrigere Selbstwirksamkeit (adjustierte β=−0,297, p=0,031) als Russischsprachige, unabhängig von Alter, Einkommen und operativer Historie. Längere Erkrankungsdauer war mit höherer Selbstwirksamkeit assoziiert (p=0,007). Patient*innen zeigten starkes Vertrauen zu Ärzt*innen, aber begrenzte Eigeninitiative beim Befolgen externer Reminder.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249266",
+  "journal": "Clin Ophthalmol",
+  "year": "2026",
+  "author": "Wang L et al.",
+  "pubdate": "23.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.2147/OPTH.S612479",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, High-Volume-Zentrum; Übertragbarkeit auf deutsche ambulante Operationszentren mittel",
+  "title": "Überlappende Kataraktchirurgie verdoppelt Operationssaal-Durchsatz ohne Sicherheitsbeeinträchtigung",
+  "sum": "Retrospektive Vergleichsstudie von 14.049 Phakoemulsifikationen an Zhongshan Augenklinik (Feb.–Sept. 2024), die Durchsatz und Operationssaal-Auslastung zwischen überlappender Planung (ein Chirurg, zwei ORs) und sequenzieller Planung analysierte.",
+  "result": "Chirurgischer Durchsatz signifikant höher mit Überlappung: 24,40 vs. 11,78 Fälle pro Chirurg-Sitzung (Rate Ratio 2,07; 95% KI 2,00–2,15; p<0,001). Mittlere OR-Auslastungszeit kürzer (9,8±4,9 vs. 20,7±7,3 Min.). Chirurgen-Erfahrung assoziiert mit OR-Zeit; operative Seite nicht signifikant. Keine statistisch signifikanten Unterschiede in frühen postoperativen Outcomes.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249096",
+  "journal": "Ophthalmol Sci",
+  "year": "2026",
+  "author": "Townsend J et al.",
+  "pubdate": "11.11.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.xops.2026.101467",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Belgien/Portugal, akademisches Konsortium; Interpretierbarkeit für klinische Adoption relevant",
+  "title": "Erklärbare KI für Glaukomscreening: ERIC-Methode zeigt klinisch relevante Merkmale mit 98,9% Treue",
+  "sum": "Bewertung der Explainability des ERIC-Framework in einem CNN zur Detektion von Referral-würdigem Glaukom aus Fundusfotografien, mit Validierung durch Glaukomspezialisten und Analyse der Modell-Interpretierbarkeit.",
+  "result": "ERIC extrahierte Regeln mit 98,94% Fidelity bei 90,01% Genauigkeit (Original-Modell: 89,73%). 68,5% der Modell-Feature-Detektoren korrespondierten mit klinisch relevanten Regionen. Muting irrelevanter Features hatte minimalen Impact auf Genauigkeit, bestätigend, dass sich das Modell auf signifikante klinische Merkmale stützt.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248076",
+  "journal": "Front Med (Lausanne)",
+  "year": "2026",
+  "author": "Hou Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fmed.2026.2045724",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China (Innere Mongolei), routinemäßig verfügbare Laborwerte; Übertragbarkeit auf deutsche Screening-Strukturen gering",
+  "title": "Diabetische Retinopathie in Innere Mongolei: Blutglukose als Screening-Indikator identifiziert",
+  "sum": "Querschnittsstudie mit 281 Diabetiker*innen in urbanen und ländlichen Gebieten der Inneren Mongolei (Januar 2023–Dezember 2024), die Prävalenz und Risikofaktoren der DR durch gradierte Non-Mydriasis-Fundusfotografie erfasste.",
+  "result": "DR-Prävalenz: 20,6% (95% KI 16,3–25,8), urban-suburban 23,9%, rural-pastoral 18,5% (p=0,27). Mediane Nüchternblutglukose höher bei DR (10,1 vs. 8,8 mmol/L; p=0,002). Im multivariablen Modell (adjustiert für Alter, Geschlecht, BMI, Wohnort, systolischer Blutdruck) blieb Blutglukose mit DR assoziiert (adjustierte OR 1,098 pro mmol/L, 95% KI 1,027–1,175; p=0,006).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43246235",
+  "journal": "Int J Ophthalmol",
+  "year": "2027",
+  "author": "Wang X et al.",
+  "pubdate": "18.01.2027",
+  "added": "28.12.2026",
+  "doi": "10.18240/ijo.2027.01.10",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Real-World-Daten mit Anti-VEGF; praktisches Entscheidungs-Instrument für deutsche intravitreale Versorgung",
+  "title": "Ranibizumab mit PRP senkt Vitrektomie-Rate bei PDR mit Glaskörperblutung auf 34%, wenn Netzhautblick nach 4 Wochen besser wird",
+  "sum": "Retrospektive Kohortenstudie von 50 Augen mit PDR-assoziierter Glaskörperblutung ohne Traktionsablatio (Baseline), behandelt mit intravitrealer Ranibizumab (IVR) gefolgt von panretinaler Photokoagulation (PRP), um Faktoren für Vitrektomie-Konversion zu identifizieren.",
+  "result": "50 Augen (33 medizinisch, 17 chirurgisch): Bei 72% der Augen zeigte sich nach 4 Wochen IVR mindestens ein Quadrant Netzhaut-Sichtverbesserung auf Ultra-Weitfeld-Fundusaufnahmen. Vitrektomie in 34% (17 Augen) durchgeführt; 2-Jahres-Kumulativ-Wahrscheinlichkeit 47%. Netzhautblick-Verbesserung ≥1 Quadrant nach 4 Wochen stark mit reduziertem Vitrektomie-Risiko assoziiert (HR=0,07, p<0,001; 6-Monats-AUC=0,962). Finale Sehschärfe ohne signifikante Unterschiede zwischen Gruppen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243609",
   "journal": "Orv Hetil",
   "year": "2026",
