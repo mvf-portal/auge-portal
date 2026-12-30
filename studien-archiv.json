@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43253125",
+  "journal": "Acta Ophthalmol",
+  "year": "2026",
+  "author": "Yu S et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1111/aos.70291",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: Europäische Zentren, vergleichbare Versorgung für nAMD, OCT-Routinediagnostik verfügbar",
+  "title": "OCT-Phänotypen bei neovaskulärer AMD: Heterogene HTAs assoziiert mit 17–22 Buchstaben Sehschärfeverlust",
+  "sum": "Analyse von Hypertransmissionsalterationen (HTA) in En-face-OCT bei aktiver neovaskulärer AMD: Klassifikation in drei Phänotypen (homogen, heterogen, unbestimmt) und Assoziation mit Sehschärfe.",
+  "result": "119 von 136 gradablen Augen zeigten HTA. Heterogene HTAs waren mit Sehschärfeverlust von 17,1 Buchstaben (95%-CI 6,8–27,5; p=0,003) gegenüber homogenen und 22,1 Buchstaben (95%-CI 13,8–30,3; p<0,001) gegenüber unbestimmten assoziiert. Größere und foveale HTA sowie Störungen der äußeren Netzhautschichten korrelierten mit schlechterer BCVA.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251283",
+  "journal": "In Vivo",
+  "year": "2027",
+  "author": "Tsai TY et al.",
+  "pubdate": "Jan. 2027",
+  "added": "28.12.2026",
+  "doi": "10.21873/invivo.14558",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Taiwan, zentrales: Bulbusverletzungs-Registerdaten; Schweregrad und Prognose gelten weltweit",
+  "title": "Glaskörperleck nach Bulbusruptur: Risiko für schlechte Sehschärfe steigt von 8% auf 88%",
+  "sum": "Retrospektive Kohortenstudie zu Augen mit Bulbusruptur: Assoziation zwischen dokumentiertem Glaskörperleck, Wundlänge und postoperativer Sehschärfe (logMAR >1,0 ~ schlechter als 20/200) nach ca. 6 Monaten.",
+  "result": "76 Augenverletzungen: Glaskörperleck-positiv: 35/40 (88%) mit schlechter Sehschärfe vs. Leck-negativ: 3/36 (8%; p<0,001). Medianer logMAR 2,30 vs. 0,46 (p<0,001). Bei Wunden ≤5 mm: mit Leck 2/7 (29%) vs. ohne 1/33 (3%) schlechte Sehschärfe. Leck und Wundlänge korrelierten stark (κ=0,74).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43250955",
+  "journal": "Arch Soc Esp Oftalmol (Engl Ed)",
+  "year": "2026",
+  "author": "Pérez Arias BA et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.oftale.2026.502732",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien: M-SICS-Verfahren weltweit verbreitet; Hornhautendothel-Erhalt ist praxisrelevant für Deutschland",
+  "title": "Viskozellexpression bewahrt Hornhautendothel besser als Vectis-Schleife bei Kataraktoperation",
+  "sum": "Prospektive Vergleichsstudie von manueller Kleinschnittphakolyse (M-SICS) mit zwei Kernauszugstechniken (Vectis-Schleife vs. Viskozellexpression); Endothelveränderungen mittels Spekularmikroskopie.",
+  "result": "101 Augen: Vectis-Gruppe (n=37) zeigte 19,6% Endothelzellverlust nach 1 Monat und 19,9% nach 3 Monaten; Viskozellgruppe (n=31): 4,8% bzw. 5,6% (p<0,001). Hexagonalität nahm bei Vectis um 24% ab (p<0,001), bei Viskozelle um 14%; Zellgröße stieg in beiden Gruppen, höher bei Vectis (p<0,001).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43250718",
+  "journal": "Can J Ophthalmol",
+  "year": "2026",
+  "author": "Dhillon J et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.jcjo.2026.12.010",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada/international: randomisierte Studien und Registerdaten; Dexamethason-Implantate in Deutschland verfügbar",
+  "title": "Intravitreales Dexamethason bei DMÖ: unvorbehandelte Augen erreichen 10 Buchstaben mehr Sehschärfegewinn",
+  "sum": "Metaanalyse von 53 Studien (5243 Patienten) zur Prognose nach intravitrealer Dexamethason-Implantation bei diabetischem Makulaödem hinsichtlich Sehschärfe, OCT-Parameter und klinische Faktoren.",
+  "result": "Unvorbehandelte Augen zeigten höhere Odds (OR 2,05; 95%-CI 1,45–2,90; p<0,001) für ≥10 Buchstaben Verbesserung und höhere mittlere 6-Monats-Gewinne (SMD 0,26; 95%-CI 0,04–0,48; p=0,019). Vitrektomierte Augen hatten bessere logMAR BCVA bei 12 Monaten (SMD –0,46; 95%-CI –0,69 bis –0,24; p<0,001). Geschlecht, Alter, HbA1c zeigten keine signifikanten Assoziationen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248750",
+  "journal": "Clin Ophthalmol",
+  "year": "2026",
+  "author": "Johnston JK et al.",
+  "pubdate": "22.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.2147/OPTH.S631761",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA: Phase-IV-Daten; Cyclosporin-Formulierungen in Deutschland für schweres Dry Eye verfügbar",
+  "title": "Cyclosporin 0,09% verbessert Trockenes-Auge-Symptome bei Versagern mit 0,05%: OSDI sinkt um 13 Punkte",
+  "sum": "Phase-IV-Studie zu Cyclosporin A 0,09% bei Patienten mit Dryness-Eye-Erkrankung, die auf Cyclosporin A 0,05% nicht ausreichend ansprachen; offene Behandlung über 12 Wochen mit Bewertung von Symptomen (mSANDE), Hornhautfärbung und Tränenosmolalität.",
+  "result": "11 Patienten (22 Augen): zentrale Hornhautfärbung sank signifikant von Woche 4–12 mit CsA 0,09%. OSDI verbesserte sich (45,64±18,48 vs. 33,00±11,63; p=0,005). Tränenosmolarität zeigte numerische Verbesserungen. MMP-9-Genexpression sank signifikant (0,253±0,307 vs. 0,103±0,181; p=0,024); Lactoferrin, Lysozym und MUC5AC zeigten keine signifikanten Veränderungen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246787",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Hu Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.2021947",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China: Routinelaborparameter verfügbar; Übertragbarkeit auf deutsche Versorgung prüfbar",
+  "title": "Fibrinogen-Albumin-Lymphozyten-Quotient sagt diabetische Retinopathie voraus: AUC 0,78",
+  "sum": "Querschnittsstudie an 715 Patienten mit Typ-2-Diabetes zur Assoziation zwischen Fibrinogen-Albumin-Lymphozyten-Verhältnis (FALR) und diabetischer Retinopathie (DR) mittels logistischer Regression und ROC-Analyse.",
+  "result": "FALR erhöht um 1-SD: DR-Risiko steigt um 55% (adjusted OR 1,55; 95%-CI 1,22–1,97; p<0,05). FALR-Cutoff 5,50: Modell mit FALR, Alter, Diabetesdauer und Insulin-Therapie zeigte gute Diskriminierung (AUC 0,78 Discovery, AUC 0,75 Validierung). Net-Reclassification-Improvement signifikant (NRI=0,40; p<0,05).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43250035",
   "journal": "J Eval Clin Pract",
   "year": "2027",
