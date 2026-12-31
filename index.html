@@ -2426,68 +2426,48 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"In Vivo", year:"2027", pmid:"43251283",
-    author:"Tsai TY et al.", pubdate:"Jan. 2027",
-    added:"28.12.2026", doi:"10.21873/invivo.14558",
+    journal:"PLoS One", year:"2026", pmid:"43257910",
+    author:"Keorochana N et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.1371/journal.pone.0365029",
     pubtype:["Journal Article"], errata:[],
-    title:"Glaskörperleck nach Bulbusruptur: Risiko für schlechte Sehschärfe steigt von 8% auf 88%",
-    sum:"Retrospektive Kohortenstudie zu Augen mit Bulbusruptur: Assoziation zwischen dokumentiertem Glaskörperleck, Wundlänge und postoperativer Sehschärfe (logMAR &gt;1,0 ~ schlechter als 20/200) nach ca. 6 Monaten.",
-    result:"76 Augenverletzungen: Glaskörperleck-positiv: 35/40 (88%) mit schlechter Sehschärfe vs. Leck-negativ: 3/36 (8%; p&lt;0,001). Medianer logMAR 2,30 vs. 0,46 (p&lt;0,001). Bei Wunden ≤5 mm: mit Leck 2/7 (29%) vs. ohne 1/33 (3%) schlechte Sehschärfe. Leck und Wundlänge korrelierten stark (κ=0,74).",
-    transfer:"Taiwan, zentrales: Bulbusverletzungs-Registerdaten; Schweregrad und Prognose gelten weltweit"
+    title:"Vordere Uveitis schädigt Hornhautendothel dauerhaft",
+    sum:"Querschnittsstudie zu Hornhautendothelzellverlust und -morphologie bei anteriorer Uveitis.",
+    result:"Uveitische Augen zeigten signifikant niedrigere Endothelzelldiichte als Partneraugen (2317 vs. 2619 Zellen/mm²; p&lt;0,001), erhöhte Variabilität und Zusammenhang mit Infektiosität, Augeninnendruck und vorheriger Operation. Infektiöse Ätiologie und frühere Operationen unabhängig mit Endothelzellverlust assoziiert.",
+    transfer:"Thailand, aber Risikofaktoren für Endothelschaden international übertragbar"
   },
   {
-    journal:"Acta Ophthalmol", year:"2026", pmid:"43253125",
-    author:"Yu S et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1111/aos.70291",
+    journal:"Indian J Ophthalmol", year:"2027", pmid:"43256983",
+    author:"Siddharthan KS et al.", pubdate:"01.01.2027",
+    added:"30.12.2026", doi:"10.4103/IJO.IJO_1226_26",
     pubtype:["Journal Article"], errata:[],
-    title:"OCT-Phänotypen bei neovaskulärer AMD: Heterogene HTAs assoziiert mit 17–22 Buchstaben Sehschärfeverlust",
-    sum:"Analyse von Hypertransmissionsalterationen (HTA) in En-face-OCT bei aktiver neovaskulärer AMD: Klassifikation in drei Phänotypen (homogen, heterogen, unbestimmt) und Assoziation mit Sehschärfe.",
-    result:"119 von 136 gradablen Augen zeigten HTA. Heterogene HTAs waren mit Sehschärfeverlust von 17,1 Buchstaben (95%-CI 6,8–27,5; p=0,003) gegenüber homogenen und 22,1 Buchstaben (95%-CI 13,8–30,3; p&lt;0,001) gegenüber unbestimmten assoziiert. Größere und foveale HTA sowie Störungen der äußeren Netzhautschichten korrelierten mit schlechterer BCVA.",
-    transfer:"Deutschland: Europäische Zentren, vergleichbare Versorgung für nAMD, OCT-Routinediagnostik verfügbar"
+    title:"Ringimplantate mit Quervernetzung stabilisieren fortgeschrittene Keratokonusse",
+    sum:"Prospektive Studie zu 360°-Ringimplantaten mit gleichzeitiger Kollagencrossvernetzung bei fortgeschrittenem Keratokonus.",
+    result:"Nach 6 Monaten: Sehschärfe unkorrigiert von 1,15 auf 0,62 logMAR, korrigiert von 0,84 auf 0,36 logMAR (p&lt;0,001); Kmax von 61,8 auf 54,6 D; keine Implantatabstoßung, -infektion oder Migration. Stabile Implantatlage bei allen Patienten.",
+    transfer:"Indien, aber Technik und Outcomes in vergleichbaren Systemen reproduzierbar"
   },
   {
-    journal:"Can J Ophthalmol", year:"2026", pmid:"43250718",
-    author:"Dhillon J et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1016/j.jcjo.2026.12.010",
-    pubtype:["Journal Article"], errata:[],
-    title:"Intravitreales Dexamethason bei DMÖ: unvorbehandelte Augen erreichen 10 Buchstaben mehr Sehschärfegewinn",
-    sum:"Metaanalyse von 53 Studien (5243 Patienten) zur Prognose nach intravitrealer Dexamethason-Implantation bei diabetischem Makulaödem hinsichtlich Sehschärfe, OCT-Parameter und klinische Faktoren.",
-    result:"Unvorbehandelte Augen zeigten höhere Odds (OR 2,05; 95%-CI 1,45–2,90; p&lt;0,001) für ≥10 Buchstaben Verbesserung und höhere mittlere 6-Monats-Gewinne (SMD 0,26; 95%-CI 0,04–0,48; p=0,019). Vitrektomierte Augen hatten bessere logMAR BCVA bei 12 Monaten (SMD –0,46; 95%-CI –0,69 bis –0,24; p&lt;0,001). Geschlecht, Alter, HbA1c zeigten keine signifikanten Assoziationen.",
-    transfer:"Kanada/international: randomisierte Studien und Registerdaten; Dexamethason-Implantate in Deutschland verfügbar"
+    journal:"Indian J Ophthalmol", year:"2027", pmid:"43256981",
+    author:"Djunaedi LA et al.", pubdate:"01.01.2027",
+    added:"30.12.2026", doi:"10.4103/IJO.IJO_888_26",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Comparative Study"], errata:[],
+    title:"Farra Eye Model für Kapsulorhexis-Training kostengünstiger und ebenso wirksam",
+    sum:"Randomisierte Pilotstudie zum Vergleich zweier künstlicher Augenmodelle für Kataraktchirurgie-Training.",
+    result:"Farra Eye Model zeigte höhere ICO:OSCAR-Scores und bessere Outcomes bei Pinzettengriff, Dauer und Kapsulorhexisgröße als Kitaro, ohne statistisch signifikante Unterschiede (alle p&gt;0,05). Farra-Gruppe numerisch überlegen bei allen Parametern.",
+    transfer:"Indonesien, international anwendbar; ermöglicht kostengünstigere Ausbildung in Ressourcen-limitierten Ländern"
   },
   {
-    journal:"Arch Soc Esp Oftalmol (Engl Ed)", year:"2026", pmid:"43250955",
-    author:"Pérez Arias BA et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1016/j.oftale.2026.502732",
-    pubtype:["Journal Article"], errata:[],
-    title:"Viskozellexpression bewahrt Hornhautendothel besser als Vectis-Schleife bei Kataraktoperation",
-    sum:"Prospektive Vergleichsstudie von manueller Kleinschnittphakolyse (M-SICS) mit zwei Kernauszugstechniken (Vectis-Schleife vs. Viskozellexpression); Endothelveränderungen mittels Spekularmikroskopie.",
-    result:"101 Augen: Vectis-Gruppe (n=37) zeigte 19,6% Endothelzellverlust nach 1 Monat und 19,9% nach 3 Monaten; Viskozellgruppe (n=31): 4,8% bzw. 5,6% (p&lt;0,001). Hexagonalität nahm bei Vectis um 24% ab (p&lt;0,001), bei Viskozelle um 14%; Zellgröße stieg in beiden Gruppen, höher bei Vectis (p&lt;0,001).",
-    transfer:"Spanien: M-SICS-Verfahren weltweit verbreitet; Hornhautendothel-Erhalt ist praxisrelevant für Deutschland"
-  },
-  {
-    journal:"Clin Ophthalmol", year:"2026", pmid:"43248750",
-    author:"Johnston JK et al.", pubdate:"22.12.2026",
-    added:"28.12.2026", doi:"10.2147/OPTH.S631761",
-    pubtype:["Journal Article"], errata:[],
-    title:"Cyclosporin 0,09% verbessert Trockenes-Auge-Symptome bei Versagern mit 0,05%: OSDI sinkt um 13 Punkte",
-    sum:"Phase-IV-Studie zu Cyclosporin A 0,09% bei Patienten mit Dryness-Eye-Erkrankung, die auf Cyclosporin A 0,05% nicht ausreichend ansprachen; offene Behandlung über 12 Wochen mit Bewertung von Symptomen (mSANDE), Hornhautfärbung und Tränenosmolalität.",
-    result:"11 Patienten (22 Augen): zentrale Hornhautfärbung sank signifikant von Woche 4–12 mit CsA 0,09%. OSDI verbesserte sich (45,64±18,48 vs. 33,00±11,63; p=0,005). Tränenosmolarität zeigte numerische Verbesserungen. MMP-9-Genexpression sank signifikant (0,253±0,307 vs. 0,103±0,181; p=0,024); Lactoferrin, Lysozym und MUC5AC zeigten keine signifikanten Veränderungen.",
-    transfer:"USA: Phase-IV-Daten; Cyclosporin-Formulierungen in Deutschland für schweres Dry Eye verfügbar"
-  },
-  {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43246787",
-    author:"Hu Y et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fendo.2026.2021947",
-    pubtype:["Journal Article"], errata:[],
-    title:"Fibrinogen-Albumin-Lymphozyten-Quotient sagt diabetische Retinopathie voraus: AUC 0,78",
-    sum:"Querschnittsstudie an 715 Patienten mit Typ-2-Diabetes zur Assoziation zwischen Fibrinogen-Albumin-Lymphozyten-Verhältnis (FALR) und diabetischer Retinopathie (DR) mittels logistischer Regression und ROC-Analyse.",
-    result:"FALR erhöht um 1-SD: DR-Risiko steigt um 55% (adjusted OR 1,55; 95%-CI 1,22–1,97; p&lt;0,05). FALR-Cutoff 5,50: Modell mit FALR, Alter, Diabetesdauer und Insulin-Therapie zeigte gute Diskriminierung (AUC 0,78 Discovery, AUC 0,75 Validierung). Net-Reclassification-Improvement signifikant (NRI=0,40; p&lt;0,05).",
-    transfer:"China: Routinelaborparameter verfügbar; Übertragbarkeit auf deutsche Versorgung prüfbar"
+    journal:"Surv Ophthalmol", year:"2026", pmid:"43254108",
+    author:"Campos MAG et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1016/j.survophthal.2026.12.007",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Tragbare Kameras ermöglichen wirksames Screening auf diabetische Retinopathie in abgelegenen Gebieten",
+    sum:"Systematische Übersicht und Metaanalyse zur diagnostischen Leistung tragbarer Funduskameras beim Screening auf diabetische Retinopathie in unterversorgten Regionen.",
+    result:"8 Studien, 18.592 Teilnehmer: gepoolte Sensitivität 0,88 (95%-KI 0,83–0,91), Spezifität 0,86 (95%-KI 0,81–0,90). Bildqualität moderat, aber Screeningpotenzial nachgewiesen. Standardisierte Bildqualitätsmetriken und Implementierungsdaten noch erforderlich.",
+    transfer:"Mehrländerstudie mit Daten aus Brasilien, Ägypten, Indien, Mexiko, Philippinen; dezentrales Screening auch in Deutschland für unterversorgte Regionen relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2512,7 +2492,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "30.12.2026";
+const NEWS_STAND = "31.12.2026";
 const NEWS = [
   {titel:"Podcast von Retina plus: Lasertherapie bei Netzhauterkrankungen", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/podcast-von-retina-plus-lasertherapie-bei-netzhauterkrankungen/"},
   {titel:"Patientensymposium zu AMD in Berlin: PRO RETINA beim DOG-Kongress", datum:"2026-09-10", url:"https://www.monitor-versorgungsforschung.de/news/patientensymposium-zu-amd-in-berlin-pro-retina-beim-dog-kongress/"},

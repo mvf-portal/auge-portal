@@ -1,5 +1,80 @@
 [
  {
+  "pmid": "43257910",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Keorochana N et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0365029",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Thailand, aber Risikofaktoren für Endothelschaden international übertragbar",
+  "title": "Vordere Uveitis schädigt Hornhautendothel dauerhaft",
+  "sum": "Querschnittsstudie zu Hornhautendothelzellverlust und -morphologie bei anteriorer Uveitis.",
+  "result": "Uveitische Augen zeigten signifikant niedrigere Endothelzelldiichte als Partneraugen (2317 vs. 2619 Zellen/mm²; p<0,001), erhöhte Variabilität und Zusammenhang mit Infektiosität, Augeninnendruck und vorheriger Operation. Infektiöse Ätiologie und frühere Operationen unabhängig mit Endothelzellverlust assoziiert.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256983",
+  "journal": "Indian J Ophthalmol",
+  "year": "2027",
+  "author": "Siddharthan KS et al.",
+  "pubdate": "01.01.2027",
+  "added": "30.12.2026",
+  "doi": "10.4103/IJO.IJO_1226_26",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien, aber Technik und Outcomes in vergleichbaren Systemen reproduzierbar",
+  "title": "Ringimplantate mit Quervernetzung stabilisieren fortgeschrittene Keratokonusse",
+  "sum": "Prospektive Studie zu 360°-Ringimplantaten mit gleichzeitiger Kollagencrossvernetzung bei fortgeschrittenem Keratokonus.",
+  "result": "Nach 6 Monaten: Sehschärfe unkorrigiert von 1,15 auf 0,62 logMAR, korrigiert von 0,84 auf 0,36 logMAR (p<0,001); Kmax von 61,8 auf 54,6 D; keine Implantatabstoßung, -infektion oder Migration. Stabile Implantatlage bei allen Patienten.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256981",
+  "journal": "Indian J Ophthalmol",
+  "year": "2027",
+  "author": "Djunaedi LA et al.",
+  "pubdate": "01.01.2027",
+  "added": "30.12.2026",
+  "doi": "10.4103/IJO.IJO_888_26",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Indonesien, international anwendbar; ermöglicht kostengünstigere Ausbildung in Ressourcen-limitierten Ländern",
+  "title": "Farra Eye Model für Kapsulorhexis-Training kostengünstiger und ebenso wirksam",
+  "sum": "Randomisierte Pilotstudie zum Vergleich zweier künstlicher Augenmodelle für Kataraktchirurgie-Training.",
+  "result": "Farra Eye Model zeigte höhere ICO:OSCAR-Scores und bessere Outcomes bei Pinzettengriff, Dauer und Kapsulorhexisgröße als Kitaro, ohne statistisch signifikante Unterschiede (alle p>0,05). Farra-Gruppe numerisch überlegen bei allen Parametern.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254108",
+  "journal": "Surv Ophthalmol",
+  "year": "2026",
+  "author": "Campos MAG et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.survophthal.2026.12.007",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Mehrländerstudie mit Daten aus Brasilien, Ägypten, Indien, Mexiko, Philippinen; dezentrales Screening auch in Deutschland für unterversorgte Regionen relevant",
+  "title": "Tragbare Kameras ermöglichen wirksames Screening auf diabetische Retinopathie in abgelegenen Gebieten",
+  "sum": "Systematische Übersicht und Metaanalyse zur diagnostischen Leistung tragbarer Funduskameras beim Screening auf diabetische Retinopathie in unterversorgten Regionen.",
+  "result": "8 Studien, 18.592 Teilnehmer: gepoolte Sensitivität 0,88 (95%-KI 0,83–0,91), Spezifität 0,86 (95%-KI 0,81–0,90). Bildqualität moderat, aber Screeningpotenzial nachgewiesen. Standardisierte Bildqualitätsmetriken und Implementierungsdaten noch erforderlich.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43253125",
   "journal": "Acta Ophthalmol",
   "year": "2026",
