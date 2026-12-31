@@ -2426,7 +2426,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2469,20 +2469,30 @@ const STUDIES = [
     result:"8 Studien, 18.592 Teilnehmer: gepoolte Sensitivität 0,88 (95%-KI 0,83–0,91), Spezifität 0,86 (95%-KI 0,81–0,90). Bildqualität moderat, aber Screeningpotenzial nachgewiesen. Standardisierte Bildqualitätsmetriken und Implementierungsdaten noch erforderlich.",
     transfer:"Mehrländerstudie mit Daten aus Brasilien, Ägypten, Indien, Mexiko, Philippinen; dezentrales Screening auch in Deutschland für unterversorgte Regionen relevant"
   },
+  {
+    journal:"Indian J Ophthalmol", year:"2027", pmid:"43256977",
+    author:"Kumawat A et al.", pubdate:"01.01.2027",
+    added:"30.12.2026", doi:"10.4103/IJO.IJO_826_26",
+    pubtype:["Journal Article", "Comparative Study", "Observational Study"], errata:[],
+    title:"Tecnis Synergy zeigt besseres Intermediärsehen als Triphobic HD bei trifokalen IOL",
+    sum:"Prospektive Vergleichsstudie von 90 Patienten (180 Augen), denen bilateral Triphobic HD (n=45) oder Tecnis Synergy (n=45) implantiert wurden, mit Messungen nach 1 und 3 Monaten.",
+    result:"Beide Linsentypen erreichten ausgezeichnete unkorrrigierte Fernvisus (Triphobic HD: 0,02±0,04 logMAR; Tecnis Synergy: 0,01±0,03 logMAR, p=0,313). Tecnis Synergy zeigte überlegenes unkorrrigiertes Intermediärsehen in allen Zeitpunkten (p&lt;0,05). Triphobic HD erreichte besseres frühes Nahsehen (Tage 1–7, p=0,004), mit vergleichbaren Ergebnissen bei 3 Monaten. VF-14-Scores waren bei Tecnis Synergy höher (p&lt;0,0001) trotz vergleichbarer Refraktion und Blendungsempfindung. Beide Linsen erreichten Brillenunabhängigkeit mit ähnlicher Zufriedenheit.",
+    transfer:"Indien - direkter Praxisbezug zu IOL-Auswahl in Deutschland"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "28.12.2026";
+const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#auge";
 const RADAR_EIGENES = 16;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "30.12.2026";
+const ZUL_STAND = "31.12.2026";
 const ZUL_EIGENE = 6;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 3;
