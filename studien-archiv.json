@@ -1,5 +1,78 @@
 [
  {
+  "pmid": "43261051",
+  "journal": "Front Med (Lausanne)",
+  "year": "2026",
+  "author": "Zhao X et al.",
+  "pubdate": "11.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fmed.2026.2032672",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, aber Therapieprinzipien und Endpunkte übertragbar auf deutsche EBM-Versorgung.",
+  "title": "Anti-VEGF + Dexamethason bei Makulaödem: Kombinationstherapie verkürzt Injektionsintervalle",
+  "sum": "Randomisierte Studie zur Vergleich von kombinierter intravitrealer Therapie (Conbercept + Dexamethason-Implantat) versus sequenzielle Anti-VEGF-Monotherapie bei nicht-ischämischem CRVO-bedingtem Makulaödem in China.",
+  "result": "Die Kombinationsgruppe erreichte bei 12 Monaten bessere Sehschärfe (mittlere Differenz 0,09 logMAR; 4,5 ETDRS-Buchstaben), längere Intervalverlängerung bis zur ersten PRN-Retreatment (12,98 ± 1,07 vs. 7,33 ± 1,96 Wochen) und reduzierte Gesamtinjektionen über 12 Monate (5,07 ± 0,98 vs. 7,50 ± 0,94; p < 0,001) bei akzeptabler Sicherheit.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260709",
+  "journal": "Ophthalmol Sci",
+  "year": "2026",
+  "author": "Shakespeare RD et al.",
+  "pubdate": "06.11.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.xops.2026.101461",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Englisches NHS-Screening-Programm, vergleichbares Gesundheitssystem; Gefäßmerkmale als prognostische Indikatoren übertragbar.",
+  "title": "Netzhautgefäßmorphologie prognostiziert diabetische Retinopathie: englisches Screening-Programm",
+  "sum": "Querschnittsstudie mit 178.911 Begegnungen aus diabetischen Augen-Screening-Programm Nordost-Londons (2021–2022) zur Assoziation von Netzhautgefäßmorphologie (Arteriolen-/Venenweite, -tortuosität, Gefäßkaliber-Uniformität) und Diabetische-Retinopathie-Schweregrad.",
+  "result": "Mit zunehmender DR-Schweregrad sank die Arteriolarweite der großen Netzhautgefäße linear; Venenweite und Tortuosität (arterioll und venös) stiegen linear an. Flächen und Gefäßkaliber-Uniformität zeigten kurvilineares Muster mit stärkeren Reduktionen in fortgeschrittenen DR-Stadien. Systematische Unterschiede nach Alter und Ethnizität, aber Assoziationsrichtung überwiegend ähnlich.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258870",
+  "journal": "Am J Ophthalmol",
+  "year": "2026",
+  "author": "Almobayed A et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1016/j.ajo.2026.12.023",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten aus Großkohorten-Netzwerk; Befund zur Sicherheit von Glaukommedikamenten übertragbar.",
+  "title": "Methazolamid bei Glaukom: Niedrigeres Nierenstein-Risiko als Acetazolamid",
+  "sum": "Retrospektive Kohortenstudie aus 77 US-Gesundheitsorganisationen zum Vergleich des Nierensteinrisikos unter Methazolamid versus Acetazolamid bei Glaukompatienten, nach Propensity-Score-Matching (3.284 pro Gruppe).",
+  "result": "Nach PSM reduziertes Nierensteinrisiko unter Methazolamid: Kumulative Inzidenz 1,45 % vs. 2,19 % nach 3 Jahren (HR 0,657; 95%-CI 0,438–0,984; p = 0,040) und 2,04 % vs. 3,12 % nach 5 Jahren (HR 0,660; 95%-CI 0,461–0,945; p = 0,022). Absolute Risikodifferenz 1,08 Prozentpunkte.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258541",
+  "journal": "Transl Vis Sci Technol",
+  "year": "2026",
+  "author": "Estrada-Puente C et al.",
+  "pubdate": "22.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1167/tvst.15.12.31",
+  "pubtype": [
+   "Clinical Trial",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Seltene Erkrankung ohne zugelassene Pharmakotherapie; Phase-2-Ergebnisse stützen große randomisierte Prüfungen.",
+  "title": "Intravitreales Methotrexat bei RHO-RP sicher und mit Funktionsgewinnen",
+  "sum": "Phase-2-Studie zu Sicherheit und Verträglichkeit intravitrealen Methotrexats (ADX-2191) bei Rhodopsin-assoziierter autosomal-dominanter Retinitis Pigmentosa an 8 Patienten über 120 Tage.",
+  "result": "Behandelte Augen zeigten größere Verbesserungen als unbehandelte: beste korrigierte Sehschärfe +5,1 Buchstaben (p < 0,0001) in der Q4W-Kohorte, Dunkellichtsehschärfe +2,2 Buchstaben (p ≤ 0,001), Makularempfindlichkeit +2,52 dB (p < 0,0001), Rod-vermittelte Empfindlichkeit +3,51 dB Cyan (p < 0,0001). Keine ernsten Nebenwirkungen oder Ausstiegsverben; alle Nebeneffekte mild.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257910",
   "journal": "PLoS One",
   "year": "2026",
