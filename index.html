@@ -2426,9 +2426,29 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Front Med (Lausanne)", year:"2026", pmid:"43261051",
+    author:"Zhao X et al.", pubdate:"11.12.2026",
+    added:"31.12.2026", doi:"10.3389/fmed.2026.2032672",
+    pubtype:["Journal Article"], errata:[],
+    title:"Anti-VEGF + Dexamethason bei Makulaödem: Kombinationstherapie verkürzt Injektionsintervalle",
+    sum:"Randomisierte Studie zur Vergleich von kombinierter intravitrealer Therapie (Conbercept + Dexamethason-Implantat) versus sequenzielle Anti-VEGF-Monotherapie bei nicht-ischämischem CRVO-bedingtem Makulaödem in China.",
+    result:"Die Kombinationsgruppe erreichte bei 12 Monaten bessere Sehschärfe (mittlere Differenz 0,09 logMAR; 4,5 ETDRS-Buchstaben), längere Intervalverlängerung bis zur ersten PRN-Retreatment (12,98 ± 1,07 vs. 7,33 ± 1,96 Wochen) und reduzierte Gesamtinjektionen über 12 Monate (5,07 ± 0,98 vs. 7,50 ± 0,94; p &lt; 0,001) bei akzeptabler Sicherheit.",
+    transfer:"China-Daten, aber Therapieprinzipien und Endpunkte übertragbar auf deutsche EBM-Versorgung."
+  },
+  {
+    journal:"Ophthalmol Sci", year:"2026", pmid:"43260709",
+    author:"Shakespeare RD et al.", pubdate:"06.11.2026",
+    added:"31.12.2026", doi:"10.1016/j.xops.2026.101461",
+    pubtype:["Journal Article"], errata:[],
+    title:"Netzhautgefäßmorphologie prognostiziert diabetische Retinopathie: englisches Screening-Programm",
+    sum:"Querschnittsstudie mit 178.911 Begegnungen aus diabetischen Augen-Screening-Programm Nordost-Londons (2021–2022) zur Assoziation von Netzhautgefäßmorphologie (Arteriolen-/Venenweite, -tortuosität, Gefäßkaliber-Uniformität) und Diabetische-Retinopathie-Schweregrad.",
+    result:"Mit zunehmender DR-Schweregrad sank die Arteriolarweite der großen Netzhautgefäße linear; Venenweite und Tortuosität (arterioll und venös) stiegen linear an. Flächen und Gefäßkaliber-Uniformität zeigten kurvilineares Muster mit stärkeren Reduktionen in fortgeschrittenen DR-Stadien. Systematische Unterschiede nach Alter und Ethnizität, aber Assoziationsrichtung überwiegend ähnlich.",
+    transfer:"Englisches NHS-Screening-Programm, vergleichbares Gesundheitssystem; Gefäßmerkmale als prognostische Indikatoren übertragbar."
+  },
   {
     journal:"Am J Ophthalmol", year:"2026", pmid:"43258870",
     author:"Almobayed A et al.", pubdate:"30.12.2026",
@@ -2450,24 +2470,24 @@ const STUDIES = [
     transfer:"Seltene Erkrankung ohne zugelassene Pharmakotherapie; Phase-2-Ergebnisse stützen große randomisierte Prüfungen."
   },
   {
-    journal:"Front Med (Lausanne)", year:"2026", pmid:"43261051",
-    author:"Zhao X et al.", pubdate:"11.12.2026",
-    added:"31.12.2026", doi:"10.3389/fmed.2026.2032672",
+    journal:"Transl Vis Sci Technol", year:"2026", pmid:"43258530",
+    author:"Sauer Y et al.", pubdate:"21.12.2026",
+    added:"30.12.2026", doi:"10.1167/tvst.15.12.30",
     pubtype:["Journal Article"], errata:[],
-    title:"Anti-VEGF + Dexamethason bei Makulaödem: Kombinationstherapie verkürzt Injektionsintervalle",
-    sum:"Randomisierte Studie zur Vergleich von kombinierter intravitrealer Therapie (Conbercept + Dexamethason-Implantat) versus sequenzielle Anti-VEGF-Monotherapie bei nicht-ischämischem CRVO-bedingtem Makulaödem in China.",
-    result:"Die Kombinationsgruppe erreichte bei 12 Monaten bessere Sehschärfe (mittlere Differenz 0,09 logMAR; 4,5 ETDRS-Buchstaben), längere Intervalverlängerung bis zur ersten PRN-Retreatment (12,98 ± 1,07 vs. 7,33 ± 1,96 Wochen) und reduzierte Gesamtinjektionen über 12 Monate (5,07 ± 0,98 vs. 7,50 ± 0,94; p &lt; 0,001) bei akzeptabler Sicherheit.",
-    transfer:"China-Daten, aber Therapieprinzipien und Endpunkte übertragbar auf deutsche EBM-Versorgung."
+    title:"Optische Unschärfe erhöht kognitiven Aufwand bei Alltagsaufgaben",
+    sum:"Studie untersuchte, wie Sehunschärfe durch Brechungsfehler nicht nur die Aufgabenleistung, sondern auch die kognitive Belastung bei visuomotorischen Tätigkeiten beeinflusst.",
+    result:"Bei zunehmender Linsenunschärfe sank die Aufgabenleistung signifikant und stieg die subjektive kognitive Last (NASA-TLX). EEG zeigte konditionsabhängige Veränderungen: Abnahme von Theta- und Alpha-Aktivität im Okzipitallappen, Zunahme der Theta-Leistung im präfrontalen Kortex und reduzierte Alpha-Aktivität im Parietallappen. Präzise optische Korrektur reduziert nicht nur visuelles Unwohlsein, sondern auch kognitive Belastung im Alltag.",
+    transfer:"Deutsche Arbeitsmedizin, Arbeitsplatzoptometrie; Grundlage für Sehhilfen-Empfehlungen"
   },
   {
-    journal:"Ophthalmol Sci", year:"2026", pmid:"43260709",
-    author:"Shakespeare RD et al.", pubdate:"06.11.2026",
-    added:"31.12.2026", doi:"10.1016/j.xops.2026.101461",
+    journal:"Pharmacol Res", year:"2026", pmid:"43139302",
+    author:"Patzelt S et al.", pubdate:"04.12.2026",
+    added:"04.12.2026", doi:"10.1016/j.phrs.2026.109809",
     pubtype:["Journal Article"], errata:[],
-    title:"Netzhautgefäßmorphologie prognostiziert diabetische Retinopathie: englisches Screening-Programm",
-    sum:"Querschnittsstudie mit 178.911 Begegnungen aus diabetischen Augen-Screening-Programm Nordost-Londons (2021–2022) zur Assoziation von Netzhautgefäßmorphologie (Arteriolen-/Venenweite, -tortuosität, Gefäßkaliber-Uniformität) und Diabetische-Retinopathie-Schweregrad.",
-    result:"Mit zunehmender DR-Schweregrad sank die Arteriolarweite der großen Netzhautgefäße linear; Venenweite und Tortuosität (arterioll und venös) stiegen linear an. Flächen und Gefäßkaliber-Uniformität zeigten kurvilineares Muster mit stärkeren Reduktionen in fortgeschrittenen DR-Stadien. Systematische Unterschiede nach Alter und Ethnizität, aber Assoziationsrichtung überwiegend ähnlich.",
-    transfer:"Englisches NHS-Screening-Programm, vergleichbares Gesundheitssystem; Gefäßmerkmale als prognostische Indikatoren übertragbar."
+    title:"Lokale CXCR1/2-Hemmung lindert Vernarbung bei Pemphigoid der Bindehaut",
+    sum:"Studie prüfte, ob ein lokaler CXCR1/2-Antagonist (Ladarixin) Entzündung und Vernarbung bei experimentellem Anti-Laminin-332-Pemphigoid der Bindehaut unterdrückt.",
+    result:"Ladarixin 0,5% reduzierte Bindehautspaltung als primärer Endpunkt in allen vier Behandlungsansätzen signifikant. Zusätzliche Endpunkte (Tränenfluss, Lidödem, Hornhauterosionen, subepitheliale Infiltrate) wurden in den meisten Ansätzen erreicht. In Gewebeschnitten: reduzierte Neutrophilen-Infiltration, verminderte NETose-Marker, reduzierte TGF-β-Signalisierung, Fibroblasten-Aktivierung und Kollagenablagerung. Systemische Gabe zeigte keinen Effekt auf den primären Endpunkt.",
+    transfer:"Deutschland/Europa, Mukosales Pemphigoid betrifft beide Systeme; Vorbereitung klinischer Studie"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2502,7 @@ const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [],
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "31.12.2026";
+const ZUL_STAND = "01.01.2027";
 const ZUL_EIGENE = 6;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 3;

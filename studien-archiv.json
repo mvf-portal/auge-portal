@@ -73,6 +73,42 @@
   "aufgenommen": "2027-01-01"
  },
  {
+  "pmid": "43258530",
+  "journal": "Transl Vis Sci Technol",
+  "year": "2026",
+  "author": "Sauer Y et al.",
+  "pubdate": "21.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1167/tvst.15.12.30",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Arbeitsmedizin, Arbeitsplatzoptometrie; Grundlage für Sehhilfen-Empfehlungen",
+  "title": "Optische Unschärfe erhöht kognitiven Aufwand bei Alltagsaufgaben",
+  "sum": "Studie untersuchte, wie Sehunschärfe durch Brechungsfehler nicht nur die Aufgabenleistung, sondern auch die kognitive Belastung bei visuomotorischen Tätigkeiten beeinflusst.",
+  "result": "Bei zunehmender Linsenunschärfe sank die Aufgabenleistung signifikant und stieg die subjektive kognitive Last (NASA-TLX). EEG zeigte konditionsabhängige Veränderungen: Abnahme von Theta- und Alpha-Aktivität im Okzipitallappen, Zunahme der Theta-Leistung im präfrontalen Kortex und reduzierte Alpha-Aktivität im Parietallappen. Präzise optische Korrektur reduziert nicht nur visuelles Unwohlsein, sondern auch kognitive Belastung im Alltag.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43139302",
+  "journal": "Pharmacol Res",
+  "year": "2026",
+  "author": "Patzelt S et al.",
+  "pubdate": "04.12.2026",
+  "added": "04.12.2026",
+  "doi": "10.1016/j.phrs.2026.109809",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland/Europa, Mukosales Pemphigoid betrifft beide Systeme; Vorbereitung klinischer Studie",
+  "title": "Lokale CXCR1/2-Hemmung lindert Vernarbung bei Pemphigoid der Bindehaut",
+  "sum": "Studie prüfte, ob ein lokaler CXCR1/2-Antagonist (Ladarixin) Entzündung und Vernarbung bei experimentellem Anti-Laminin-332-Pemphigoid der Bindehaut unterdrückt.",
+  "result": "Ladarixin 0,5% reduzierte Bindehautspaltung als primärer Endpunkt in allen vier Behandlungsansätzen signifikant. Zusätzliche Endpunkte (Tränenfluss, Lidödem, Hornhauterosionen, subepitheliale Infiltrate) wurden in den meisten Ansätzen erreicht. In Gewebeschnitten: reduzierte Neutrophilen-Infiltration, verminderte NETose-Marker, reduzierte TGF-β-Signalisierung, Fibroblasten-Aktivierung und Kollagenablagerung. Systemische Gabe zeigte keinen Effekt auf den primären Endpunkt.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257910",
   "journal": "PLoS One",
   "year": "2026",
