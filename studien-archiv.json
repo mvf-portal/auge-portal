@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43265232",
+  "journal": "Front Cell Infect Microbiol",
+  "year": "2026",
+  "author": "Saturno MC et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fcimb.2026.2004678",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien (Sapienza Rom); kleines, nicht randomisiertes Design; Dosierungsäquivalenz nicht nachgewiesen",
+  "title": "Antivirale Langzeitprophylaxe bei herpetischer Vorderiritis: Durchbruchrezidive in 68 % über Gesamtbeobachtung",
+  "sum": "Retrospektive Studie: 38 Patienten mit PCR-bestätigter HSV-1/HSV-2/VZV-assoziierter Vorderiritis erhielten Acyclovir oder Valacyclovir mind. 12 Monate; Rezidivfreiheit und Sehschärfe dokumentiert.",
+  "result": "Im ersten Jahr rezidivfrei: 55,3 % (95%-KI 38,3–69,3 %); über Gesamtbeobachtung 91,5 Personenjahre: 68,4 % erlitten mind. ein Rezidiv, 0,59 Episoden/Personenjahr (95%-KI 0,44–0,77). Keine statistisch signifikanten Unterschiede zwischen drei Dosierungsschemen (Acyclovir 800 mg 1×, Acyclovir 400 mg 2×, Valacyclovir 500 mg 1×). Keine unerwünschten Ereignisse.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264646",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Li Y et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fendo.2026.2062627",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Metaanalytische Befunde; europäische und internationale Kohorten, Technologie international etabliert",
+  "title": "Hornhautnerven bei Diabetes progressiv geschädigt – Befunde auch vor sichtbarer Retinopathie",
+  "sum": "Metaanalyse von 17 Studien zu Hornhautnervenveränderungen (Nervenfaserdichte, Verzweigungsdichte, Faserlänge) gemessen durch konfokale Mikroskopie bei diabetischer Retinopathie-Schweregrad.",
+  "result": "Patienten ohne diabetische Retinopathie zeigten bereits reduzierte Nervenfaserdichte (Cohen's d = 0,72, p < 0,01), Verzweigungsdichte (d = 0,65, p = 0,01) und Faserlänge (d = 0,86, p < 0,01) gegenüber Kontrollen. Mit Retinopathie verschärften sich alle Parameter (d = 1,79–2,00, p < 0,01). Nervenschädigung korrelierte linear mit Retinopathie-Schweregrad.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264073",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Wu Y et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fendo.2026.2029827",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-USA-Vergleich; methodisch robust; auch deutsche GKV-Praxis nicht transferierbar",
+  "title": "Blutfette eignen sich nicht zur eigenständigen Früherkennung diabetischer Retinopathie",
+  "sum": "Vierschichtige Auswertung (Mendelsche Randomisierung, Diskriminierung, externe Validierung, NHANES-Referenz), ob Routinelipide ein transportierbares Retinopathie-Screening-Tool sind.",
+  "result": "Kein Lipid erreichte Bonferroni-Schwelle (primär: Triglyzeride OR 0,86, p = 0,009 nominal, nicht signifikant nach Korrektur). Externe Validierung in chinesischer Kohorte: AUC 0,540 (nahe Zufall). Vollständiges klinisches Modell (HbA1c, Dauer, Insulinnutzung) zeigte AUC 0,786; Lipide verschlechterten es (ΔAUC −0,003).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43258542",
+  "journal": "Invest Ophthalmol Vis Sci",
+  "year": "2026",
+  "author": "Chan X et al.",
+  "pubdate": "21.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1167/iovs.67.14.49",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Singapur, vergleichbares Aufnahmespektrum; externe Validierung in anderen Kohorten erforderlich",
+  "title": "Axiale Länge, Hornhautkrümmung und epiretinale Membranen bezeichnen myope Makuladegeneration-Progression",
+  "sum": "Kohortenstudie: 854 Augen aus 461 Patienten mit hochgradiger Myopie (≥25 mm Achsenlänge) und myoper Makuladegeneration wurden über mittlere 17,4 Monate beobachtet; Predictoren der Progression identifiziert.",
+  "result": "Progression trat in 854 Augen auf. Multivariate Logistik-Regression: größere Achsenlänge (HR 1,159 pro mm, p = 0,021), steilere Hornhautkrümmung (HR 1,145 pro Dioptrie, p = 0,032), epiretinale Membran (HR 1,715, p = 0,012), ruhende myope Neovaskularisation (HR 3,335, p < 0,001), Makulaschisis (HR 1,541, p = 0,037) und Makuladegeneration Grad 2–4 (HR 7,712, p = 0,001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43257813",
+  "journal": "Biomol Biomed",
+  "year": "2026",
+  "author": "Avram N et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.17305/bb.2026.15087",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Serbien und Bosnien; prospektive externe Validierung erforderlich",
+  "title": "Apolipoprotein-Quotient unterscheidet diabetische Retinopathie-Schweregrade mit AUC 0,922",
+  "sum": "Querschnittsstudie: 200 T2DM-Patienten (100 mit, 100 ohne DR); Serumapolipoproteine (Apo A1, Apo B) und Quotient gemessen; Assoziation mit DR-Schweregrad und diabetischem Makulaödem.",
+  "result": "Mit steigender DR-Schweregrad sank Apo A1 und Apo A1/Apo B (beide p < 0,001 für Trend), Apo B und Apo B/Apo A1 stiegen. Apo A1/Apo B-Quotient vs. Kontrollen: AUC 0,922 (95%-KI 0,882–0,962), besser als Apo A1 allein (0,851, p = 0,006) oder Apo B allein (0,842, p < 0,001). Assoziation mit DR-Schweregrad nach Adjustment für HbA1c, Dauer, konventionelle Lipide robust. DME-Assoziation nach Adjustment für DR-Schweregrad nicht signifikant.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43161977",
+  "journal": "Rheumatology (Oxford)",
+  "year": "2026",
+  "author": "Bughin A et al.",
+  "pubdate": "02.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1093/rheumatology/keag692",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multizenterstudie (Belgien, Italien, Niederlande, Deutschland); seltene Erkrankung, genetische Befunde",
+  "title": "Retinopathie bei Mevalonsäurekinase-Mangel: IL-1β-Blockade unwirksam, genetische Riskofaktoren identifiziert",
+  "sum": "Systematische Literaturübersicht und internationale Kohortenstudie: 18 MKD-Patienten mit Retinopathie (davon 2 neu, 16 publiziert); Genotyp-Phänotyp-Korrelation und IL-1β-Antagonisten-Effekt auf Sehvermögen dokumentiert.",
+  "result": "Retinopathie manifestierte sich typischerweise mit Nyktalopie in Kindheit (Median 8 Jahre), verschlechterte sich bei den meisten. MVK-Varianten (Ala334Thr, His20Pro, Trp62Ter) signifikant angereichert in Retinopathie-Kohorte vs. Eurofever-Register. IL-1β-Blockade (n=4): Retinopathie trat unter Therapie in 1 auf, progredierte in 2, stabil in 1. IL-1β-Antagonisten nicht wirksam auf Retinopathie.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43261051",
   "journal": "Front Med (Lausanne)",
   "year": "2026",
